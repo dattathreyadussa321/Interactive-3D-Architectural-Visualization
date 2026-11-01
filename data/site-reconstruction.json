@@ -1,0 +1,21 @@
+{
+  "status": "provisional_context_not_modern_survey",
+  "evidence": "proportional_inference",
+  "uncertaintyStatus": "not_quantified",
+  "sources": ["Mitra p56/PDF62 unscaled plan: sanctuary west of jagamohana and shared connection", "Mitra p18/PDF24: surviving sanctuary wall massing", "User aerial P3/P6: grass lawns, stone approaches and archaeological compound", "Ganguly Plate XXIV/PDF554: site topology only"],
+  "method": "Manual plan and silhouette ratio fitting relative to the provisional jagamohana. Dimensions below are explicit design estimates, not measurements. Boundary and lawn geometry provide a simplified visual context; exact modern limits remain unknown.",
+  "sanctuary": {
+    "centreXMeters": -33,
+    "coreHalfWidthMeters": 11.1,
+    "platformHalfWidthMeters": 15.6,
+    "wallThicknessMeters": 1.8,
+    "passageWidthMeters": 4.4,
+    "wallHeightByFaceMeters": [7.4,8.2,6.6,7.8],
+    "survivingCrestFractions": [0.82,0.93,1,0.91,0.76,0.85,0.96,0.88,0.78],
+    "courseHeightMeters": 0.46,
+    "note": "Crest variation is a schematic broken silhouette, not a per-stone damage survey. Sanctuary roof and tower absent. No exact decorative or sculptural reconstruction."
+  },
+  "connection": {"westXMeters":-24,"eastXMeters":-14,"halfWidthMeters":4.4,"note":"Continuous shared-platform connection at the existing platform datum. Latest user authorization opens the jagamohana west passage in walkthrough mode; sealed comparison mode retains the blocking wall."},
+  "compound": {"westXMeters":-77,"eastXMeters":88,"halfDepthMeters":50,"wallHeightMeters":1.1,"wallThicknessMeters":0.65,"gateWidthMeters":10,"note":"Simplified low enclosing wall, extended east for the detached Natamandira court; not an exact present-day boundary survey."},
+  "landscape": {"courtWestXMeters":-54,"courtEastXMeters":31,"courtHalfDepthMeters":23,"approachWidthMeters":10,"perimeterPathWidthMeters":3,"groundExtentMeters":240,"note":"Short lawn outside the paved monument apron; no grass on temple stone or stairs. Detached hall/context temples are not represented by this landscaping."}
+}

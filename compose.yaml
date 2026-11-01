@@ -1,0 +1,26 @@
+services:
+  app:
+    profiles: [development]
+    init: true
+    build:
+      context: .
+      target: development
+    ports:
+      - "127.0.0.1:${DEV_PORT:-5173}:5173"
+    volumes:
+      - ./src:/app/src:ro
+      - ./public:/app/public:ro
+      - ./data:/app/data:ro
+      - ./tests:/app/tests:ro
+      - ./index.html:/app/index.html:ro
+      - ./vite.config.ts:/app/vite.config.ts:ro
+      - ./tsconfig.json:/app/tsconfig.json:ro
+    environment:
+      VITE_USE_POLLING: "true"
+  production:
+    restart: unless-stopped
+    build:
+      context: .
+      target: production
+    ports:
+      - "127.0.0.1:${APP_PORT:-8080}:80"

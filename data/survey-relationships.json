@@ -1,0 +1,60 @@
+{
+  "schemaVersion": 1,
+  "relationships": [
+    {
+      "id": "wheel-hub-within-rim",
+      "kind": "less_than",
+      "measurementIds": [
+        "WHEEL-REFERENCE.hubDiameter.G447"
+      ],
+      "resultId": "WHEEL-REFERENCE.diameter.G447",
+      "toleranceMeters": 0,
+      "sourceReference": "Ganguly p447/PDF542"
+    },
+    {
+      "id": "wheel-axle-within-hub",
+      "kind": "less_than",
+      "measurementIds": [
+        "WHEEL-REFERENCE.axleDiameter.G447"
+      ],
+      "resultId": "WHEEL-REFERENCE.hubDiameter.G447",
+      "toleranceMeters": 0,
+      "sourceReference": "Ganguly p447/PDF542"
+    },
+    {
+      "id": "nata-interior-within-wall",
+      "kind": "less_than",
+      "measurementIds": [
+        "NATA.wallInteriorEW.G470"
+      ],
+      "resultId": "NATA.wallExteriorSquareSide.G470",
+      "toleranceMeters": 0,
+      "sourceReference": "Ganguly p470/PDF569"
+    },
+    {
+      "id": "nata-wall-within-platform",
+      "kind": "less_than",
+      "measurementIds": [
+        "NATA.wallExteriorSquareSide.G470"
+      ],
+      "resultId": "NATA.externalSquareSideExcludingStairs.G466",
+      "toleranceMeters": 0,
+      "sourceReference": "Ganguly pp466,470/PDF563,569"
+    },
+    {
+      "id": "roof-group-sum",
+      "kind": "sum",
+      "measurementIds": [
+        "JAG-POTALA-1.height.G459",
+        "JAG-POTALA-1.kantiHeight.G459",
+        "JAG-POTALA-2.height.G459",
+        "JAG-POTALA-2.kantiHeight.G459",
+        "JAG-POTALA-3.height.G459"
+      ],
+      "resultId": "JAG.roofTotalHeight.G459",
+      "toleranceMeters": 1e-8,
+      "sourceReference": "Ganguly p459/PDF556"
+    }
+  ],
+  "notes": "Numerical tolerance is floating-point arithmetic tolerance, not historical survey uncertainty. Disputed component totals are reported, not forced to fit."
+}

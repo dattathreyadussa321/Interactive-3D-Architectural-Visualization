@@ -1,0 +1,1157 @@
+{
+  "schemaVersion": 1,
+  "status": "stage_2_provisional",
+  "authorization": "User Stage 2 authorization; historical evidence remains evidence_only",
+  "parameters": [
+    {
+      "id": "plinth.basement",
+      "valueMeters": 0.3048,
+      "sourceImage": "Ganguly PDF535/p444",
+      "fittingMethod": "Historical transfer: basement vertical extent. Modern applicability remains provisional.",
+      "evidence": "proportional_inference",
+      "uncertaintyMeters": null,
+      "uncertaintyStatus": "not_quantified",
+      "sourceMeasurementIds": [
+        "PLINTH.basementHeight.G444"
+      ],
+      "status": "provisional",
+      "scope": "primary_architecture",
+      "notes": "Stage 2 interpretation only. Does not modify or approve the survey record."
+    },
+    {
+      "id": "plinth.lower",
+      "valueMeters": 4.0386,
+      "sourceImage": "Ganguly PDF538/p445",
+      "fittingMethod": "Historical transfer: sum of five lower platform registers. Modern applicability remains provisional.",
+      "evidence": "proportional_inference",
+      "uncertaintyMeters": null,
+      "uncertaintyStatus": "not_quantified",
+      "sourceMeasurementIds": [
+        "PLINTH.lowerTalaTotal.G445"
+      ],
+      "status": "provisional",
+      "scope": "primary_architecture",
+      "notes": "Stage 2 interpretation only. Does not modify or approve the survey record."
+    },
+    {
+      "id": "plinth.lowerJanghaHeight",
+      "valueMeters": 0.889,
+      "sourceImage": "Ganguly PDF538/p445",
+      "fittingMethod": "Historical transfer: separate lower plinth register, preserving source terminology. Modern applicability remains provisional.",
+      "evidence": "proportional_inference",
+      "uncertaintyMeters": null,
+      "uncertaintyStatus": "not_quantified",
+      "sourceMeasurementIds": [
+        "PLINTH.lowerJanghaHeight.G445"
+      ],
+      "status": "provisional",
+      "scope": "primary_architecture",
+      "notes": "Stage 2 interpretation only. Does not modify or approve the survey record."
+    },
+    {
+      "id": "plinth.lowerBarandiHeight",
+      "valueMeters": 0.8382,
+      "sourceImage": "Ganguly PDF538/p445",
+      "fittingMethod": "Historical transfer: separate lower plinth register, preserving source terminology. Modern applicability remains provisional.",
+      "evidence": "proportional_inference",
+      "uncertaintyMeters": null,
+      "uncertaintyStatus": "not_quantified",
+      "sourceMeasurementIds": [
+        "PLINTH.lowerBarandiHeight.G445"
+      ],
+      "status": "provisional",
+      "scope": "primary_architecture",
+      "notes": "Stage 2 interpretation only. Does not modify or approve the survey record."
+    },
+    {
+      "id": "plinth.bandhanaHeight",
+      "valueMeters": 0.3048,
+      "sourceImage": "Ganguly PDF538/p445",
+      "fittingMethod": "Historical transfer: separate lower plinth register, preserving source terminology. Modern applicability remains provisional.",
+      "evidence": "proportional_inference",
+      "uncertaintyMeters": null,
+      "uncertaintyStatus": "not_quantified",
+      "sourceMeasurementIds": [
+        "PLINTH.bandhanaHeight.G445"
+      ],
+      "status": "provisional",
+      "scope": "primary_architecture",
+      "notes": "Stage 2 interpretation only. Does not modify or approve the survey record."
+    },
+    {
+      "id": "plinth.upperBarandiHeight",
+      "valueMeters": 1.1684,
+      "sourceImage": "Ganguly PDF538/p445",
+      "fittingMethod": "Historical transfer: separate lower plinth register, preserving source terminology. Modern applicability remains provisional.",
+      "evidence": "proportional_inference",
+      "uncertaintyMeters": null,
+      "uncertaintyStatus": "not_quantified",
+      "sourceMeasurementIds": [
+        "PLINTH.upperBarandiHeight.G445"
+      ],
+      "status": "provisional",
+      "scope": "primary_architecture",
+      "notes": "Stage 2 interpretation only. Does not modify or approve the survey record."
+    },
+    {
+      "id": "plinth.upperJanghaHeight",
+      "valueMeters": 0.8382,
+      "sourceImage": "Ganguly PDF538/p445",
+      "fittingMethod": "Historical transfer: separate lower plinth register, preserving source terminology. Modern applicability remains provisional.",
+      "evidence": "proportional_inference",
+      "uncertaintyMeters": null,
+      "uncertaintyStatus": "not_quantified",
+      "sourceMeasurementIds": [
+        "PLINTH.upperJanghaHeight.G445"
+      ],
+      "status": "provisional",
+      "scope": "primary_architecture",
+      "notes": "Stage 2 interpretation only. Does not modify or approve the survey record."
+    },
+    {
+      "id": "plinth.upper",
+      "valueMeters": 0.6858,
+      "sourceImage": "Ganguly PDF557/p460; Mitra PDF46/p40",
+      "fittingMethod": "Choose p460 upper plinth alternative 2 ft 3 in for a coherent 16 ft 6 in ground-to-top datum; p444 conflicts by one inch.",
+      "evidence": "proportional_inference",
+      "uncertaintyMeters": 0.0254,
+      "uncertaintyStatus": "manual_fit_range_not_statistical",
+      "sourceMeasurementIds": [
+        "PLINTH.upperTalaHeight.G460"
+      ],
+      "status": "provisional",
+      "scope": "primary_architecture",
+      "notes": "Stage 2 interpretation only. Does not modify or approve the survey record."
+    },
+    {
+      "id": "wall.height",
+      "valueMeters": 12.1412,
+      "sourceImage": "Ganguly PDF553/p458",
+      "fittingMethod": "Historical transfer: bada total, above upper plinth. Modern applicability remains provisional.",
+      "evidence": "proportional_inference",
+      "uncertaintyMeters": null,
+      "uncertaintyStatus": "not_quantified",
+      "sourceMeasurementIds": [
+        "JAG-WALL.badaTotalHeight.G458"
+      ],
+      "status": "provisional",
+      "scope": "primary_architecture",
+      "notes": "Stage 2 interpretation only. Does not modify or approve the survey record."
+    },
+    {
+      "id": "wall.lowerJangha",
+      "valueMeters": 3.3274,
+      "sourceImage": "Ganguly PDF553/p458; Mitra PDF53/p47",
+      "fittingMethod": "Historical transfer: Ganguly register label/order retained. Modern applicability remains provisional.",
+      "evidence": "proportional_inference",
+      "uncertaintyMeters": null,
+      "uncertaintyStatus": "not_quantified",
+      "sourceMeasurementIds": [
+        "JAG-WALL.lowerJanghaHeight.G458"
+      ],
+      "status": "provisional",
+      "scope": "primary_architecture",
+      "notes": "Stage 2 interpretation only. Does not modify or approve the survey record."
+    },
+    {
+      "id": "wall.lowerBarandi",
+      "valueMeters": 2.6924,
+      "sourceImage": "Ganguly PDF553/p458; Mitra PDF53/p47",
+      "fittingMethod": "Historical transfer: Ganguly register label/order retained. Modern applicability remains provisional.",
+      "evidence": "proportional_inference",
+      "uncertaintyMeters": null,
+      "uncertaintyStatus": "not_quantified",
+      "sourceMeasurementIds": [
+        "JAG-WALL.lowerBarandiHeight.G458"
+      ],
+      "status": "provisional",
+      "scope": "primary_architecture",
+      "notes": "Stage 2 interpretation only. Does not modify or approve the survey record."
+    },
+    {
+      "id": "wall.bandhana",
+      "valueMeters": 0.8001,
+      "sourceImage": "Ganguly PDF553/p458; Mitra PDF53/p47",
+      "fittingMethod": "Historical transfer: Ganguly register label/order retained. Modern applicability remains provisional.",
+      "evidence": "proportional_inference",
+      "uncertaintyMeters": null,
+      "uncertaintyStatus": "not_quantified",
+      "sourceMeasurementIds": [
+        "JAG-WALL.bandhanaHeight.G458"
+      ],
+      "status": "provisional",
+      "scope": "primary_architecture",
+      "notes": "Stage 2 interpretation only. Does not modify or approve the survey record."
+    },
+    {
+      "id": "wall.upperBarandi",
+      "valueMeters": 2.4765,
+      "sourceImage": "Ganguly PDF553/p458; Mitra PDF53/p47",
+      "fittingMethod": "Historical transfer: Ganguly register label/order retained. Modern applicability remains provisional.",
+      "evidence": "proportional_inference",
+      "uncertaintyMeters": null,
+      "uncertaintyStatus": "not_quantified",
+      "sourceMeasurementIds": [
+        "JAG-WALL.upperBarandiHeight.G458"
+      ],
+      "status": "provisional",
+      "scope": "primary_architecture",
+      "notes": "Stage 2 interpretation only. Does not modify or approve the survey record."
+    },
+    {
+      "id": "wall.upperJangha",
+      "valueMeters": 2.8448,
+      "sourceImage": "Ganguly PDF553/p458; Mitra PDF53/p47",
+      "fittingMethod": "Historical transfer: Ganguly register label/order retained. Modern applicability remains provisional.",
+      "evidence": "proportional_inference",
+      "uncertaintyMeters": null,
+      "uncertaintyStatus": "not_quantified",
+      "sourceMeasurementIds": [
+        "JAG-WALL.upperJanghaHeight.G458"
+      ],
+      "status": "provisional",
+      "scope": "primary_architecture",
+      "notes": "Stage 2 interpretation only. Does not modify or approve the survey record."
+    },
+    {
+      "id": "roof.group1",
+      "valueMeters": 4.7752,
+      "sourceImage": "Ganguly PDF556/p459",
+      "fittingMethod": "Historical transfer: whole roof group, not equal individual course height. Modern applicability remains provisional.",
+      "evidence": "proportional_inference",
+      "uncertaintyMeters": null,
+      "uncertaintyStatus": "not_quantified",
+      "sourceMeasurementIds": [
+        "JAG-POTALA-1.height.G459"
+      ],
+      "status": "provisional",
+      "scope": "primary_architecture",
+      "notes": "Stage 2 interpretation only. Does not modify or approve the survey record."
+    },
+    {
+      "id": "roof.group2",
+      "valueMeters": 3.2004,
+      "sourceImage": "Ganguly PDF556/p459",
+      "fittingMethod": "Historical transfer: whole roof group, not equal individual course height. Modern applicability remains provisional.",
+      "evidence": "proportional_inference",
+      "uncertaintyMeters": null,
+      "uncertaintyStatus": "not_quantified",
+      "sourceMeasurementIds": [
+        "JAG-POTALA-2.height.G459"
+      ],
+      "status": "provisional",
+      "scope": "primary_architecture",
+      "notes": "Stage 2 interpretation only. Does not modify or approve the survey record."
+    },
+    {
+      "id": "roof.group3",
+      "valueMeters": 2.2352,
+      "sourceImage": "Ganguly PDF556/p459",
+      "fittingMethod": "Historical transfer: whole roof group, not equal individual course height. Modern applicability remains provisional.",
+      "evidence": "proportional_inference",
+      "uncertaintyMeters": null,
+      "uncertaintyStatus": "not_quantified",
+      "sourceMeasurementIds": [
+        "JAG-POTALA-3.height.G459"
+      ],
+      "status": "provisional",
+      "scope": "primary_architecture",
+      "notes": "Stage 2 interpretation only. Does not modify or approve the survey record."
+    },
+    {
+      "id": "roof.kanti1",
+      "valueMeters": 2.1336,
+      "sourceImage": "Ganguly PDF556/p459",
+      "fittingMethod": "Historical transfer: recessed inter-group vertical interval. Modern applicability remains provisional.",
+      "evidence": "proportional_inference",
+      "uncertaintyMeters": null,
+      "uncertaintyStatus": "not_quantified",
+      "sourceMeasurementIds": [
+        "JAG-POTALA-1.kantiHeight.G459"
+      ],
+      "status": "provisional",
+      "scope": "primary_architecture",
+      "notes": "Stage 2 interpretation only. Does not modify or approve the survey record."
+    },
+    {
+      "id": "roof.kanti2",
+      "valueMeters": 1.7018,
+      "sourceImage": "Ganguly PDF556/p459",
+      "fittingMethod": "Historical transfer: recessed inter-group vertical interval. Modern applicability remains provisional.",
+      "evidence": "proportional_inference",
+      "uncertaintyMeters": null,
+      "uncertaintyStatus": "not_quantified",
+      "sourceMeasurementIds": [
+        "JAG-POTALA-2.kantiHeight.G459"
+      ],
+      "status": "provisional",
+      "scope": "primary_architecture",
+      "notes": "Stage 2 interpretation only. Does not modify or approve the survey record."
+    },
+    {
+      "id": "crown.height",
+      "valueMeters": 7.8486,
+      "sourceImage": "Ganguly PDF557/p460; Mitra PDF22/p16",
+      "fittingMethod": "Historical transfer: surviving composite mastaka, excludes missing kalasa. Modern applicability remains provisional.",
+      "evidence": "proportional_inference",
+      "uncertaintyMeters": null,
+      "uncertaintyStatus": "not_quantified",
+      "sourceMeasurementIds": [
+        "JAG-CROWN.combinedHeight.G460"
+      ],
+      "status": "provisional",
+      "scope": "primary_architecture",
+      "notes": "Stage 2 interpretation only. Does not modify or approve the survey record."
+    },
+    {
+      "id": "wall.halfCore",
+      "valueMeters": 12.8,
+      "sourceImage": "Mitra PDF22/p16, PDF45/p39; Ganguly Plate XXIV/PDF554",
+      "fittingMethod": "Manual envelope fit: wall core / documented 39.0652 m height ≈ 0.655; match flanking bays and avoid including detached foreground hall. Perspective and occlusion prevent exact measurement.",
+      "evidence": "photo_estimate",
+      "uncertaintyMeters": 2,
+      "uncertaintyStatus": "manual_fit_range_not_statistical",
+      "sourceMeasurementIds": [],
+      "status": "provisional",
+      "scope": "primary_architecture",
+      "notes": "Stage 2 interpretation only. Does not modify or approve the survey record."
+    },
+    {
+      "id": "wall.rahaProjection",
+      "valueMeters": 2.4,
+      "sourceImage": "Mitra PDF62/p56; Ganguly Plate XXIV/PDF554",
+      "fittingMethod": "Manual plan-shape fit, raha projection / core half-width = 0.1875.",
+      "evidence": "photo_estimate",
+      "uncertaintyMeters": 0.7,
+      "uncertaintyStatus": "manual_fit_range_not_statistical",
+      "sourceMeasurementIds": [],
+      "status": "provisional",
+      "scope": "primary_architecture",
+      "notes": "Stage 2 interpretation only. Does not modify or approve the survey record."
+    },
+    {
+      "id": "wall.anurathaProjection",
+      "valueMeters": 1.25,
+      "sourceImage": "Mitra PDF62/p56",
+      "fittingMethod": "Intermediate projection is shallower than raha but deeper than corner; fitted ratio 0.098 of core half-width.",
+      "evidence": "photo_estimate",
+      "uncertaintyMeters": 0.5,
+      "uncertaintyStatus": "manual_fit_range_not_statistical",
+      "sourceMeasurementIds": [],
+      "status": "provisional",
+      "scope": "primary_architecture",
+      "notes": "Stage 2 interpretation only. Does not modify or approve the survey record."
+    },
+    {
+      "id": "wall.kanikaProjection",
+      "valueMeters": 0.5,
+      "sourceImage": "Mitra PDF62/p56",
+      "fittingMethod": "Corner return fitted ratio 0.039 of core half-width.",
+      "evidence": "photo_estimate",
+      "uncertaintyMeters": 0.25,
+      "uncertaintyStatus": "manual_fit_range_not_statistical",
+      "sourceMeasurementIds": [],
+      "status": "provisional",
+      "scope": "primary_architecture",
+      "notes": "Stage 2 interpretation only. Does not modify or approve the survey record."
+    },
+    {
+      "id": "wall.rahaHalfWidth",
+      "valueMeters": 3.3,
+      "sourceImage": "Mitra PDF22/p16; PDF62/p56",
+      "fittingMethod": "Central stripped facade width / wall envelope ≈ 0.217, manually fitted; foreground pillars excluded.",
+      "evidence": "photo_estimate",
+      "uncertaintyMeters": 0.7,
+      "uncertaintyStatus": "manual_fit_range_not_statistical",
+      "sourceMeasurementIds": [],
+      "status": "provisional",
+      "scope": "primary_architecture",
+      "notes": "Stage 2 interpretation only. Does not modify or approve the survey record."
+    },
+    {
+      "id": "wall.anurathaInner",
+      "valueMeters": 5.2,
+      "sourceImage": "Mitra PDF62/p56",
+      "fittingMethod": "First inner intermediate-bay edge / core half-width = 0.406.",
+      "evidence": "photo_estimate",
+      "uncertaintyMeters": 0.7,
+      "uncertaintyStatus": "manual_fit_range_not_statistical",
+      "sourceMeasurementIds": [],
+      "status": "provisional",
+      "scope": "primary_architecture",
+      "notes": "Stage 2 interpretation only. Does not modify or approve the survey record."
+    },
+    {
+      "id": "wall.anurathaOuter",
+      "valueMeters": 8.6,
+      "sourceImage": "Mitra PDF62/p56",
+      "fittingMethod": "Intermediate-bay outer edge / core half-width = 0.672.",
+      "evidence": "photo_estimate",
+      "uncertaintyMeters": 0.7,
+      "uncertaintyStatus": "manual_fit_range_not_statistical",
+      "sourceMeasurementIds": [],
+      "status": "provisional",
+      "scope": "primary_architecture",
+      "notes": "Stage 2 interpretation only. Does not modify or approve the survey record."
+    },
+    {
+      "id": "wall.cornerInner",
+      "valueMeters": 10.2,
+      "sourceImage": "Mitra PDF62/p56",
+      "fittingMethod": "Corner bay begins at ≈0.797 core half-width; preserves intervening recess.",
+      "evidence": "photo_estimate",
+      "uncertaintyMeters": 0.6,
+      "uncertaintyStatus": "manual_fit_range_not_statistical",
+      "sourceMeasurementIds": [],
+      "status": "provisional",
+      "scope": "primary_architecture",
+      "notes": "Stage 2 interpretation only. Does not modify or approve the survey record."
+    },
+    {
+      "id": "moulding.projection",
+      "valueMeters": 0.32,
+      "sourceImage": "Mitra PDF47/p41; PDF51/p45",
+      "fittingMethod": "Maximum moulding lip ~1/9 of nearby wheel diameter in oblique photograph; obliquity uncorrected.",
+      "evidence": "photo_estimate",
+      "uncertaintyMeters": 0.12,
+      "uncertaintyStatus": "manual_fit_range_not_statistical",
+      "sourceMeasurementIds": [],
+      "status": "provisional",
+      "scope": "primary_architecture",
+      "notes": "Stage 2 interpretation only. Does not modify or approve the survey record."
+    },
+    {
+      "id": "wall.nicheDepth",
+      "valueMeters": 0.3,
+      "sourceImage": "Mitra PDF54/p48; user P4",
+      "fittingMethod": "Shallow architectural niche shell from shadowed reveals; relief bodies omitted.",
+      "evidence": "photo_estimate",
+      "uncertaintyMeters": 0.15,
+      "uncertaintyStatus": "manual_fit_range_not_statistical",
+      "sourceMeasurementIds": [],
+      "status": "provisional",
+      "scope": "primary_architecture",
+      "notes": "Stage 2 interpretation only. Does not modify or approve the survey record."
+    },
+    {
+      "id": "wall.jointDepth",
+      "valueMeters": 0.018,
+      "sourceImage": "Mitra PDF57/p51; user P5",
+      "fittingMethod": "Subtle course setback selected below photo-resolvable size; bounded visual fit, not surveyed joint.",
+      "evidence": "photo_estimate",
+      "uncertaintyMeters": 0.012,
+      "uncertaintyStatus": "manual_fit_range_not_statistical",
+      "sourceMeasurementIds": [],
+      "status": "provisional",
+      "scope": "primary_architecture",
+      "notes": "Stage 2 interpretation only. Does not modify or approve the survey record."
+    },
+    {
+      "id": "plinth.halfWidth",
+      "valueMeters": 17.2,
+      "sourceImage": "Mitra PDF45/p39; PDF62/p56",
+      "fittingMethod": "Platform lateral envelope ~1.13 of maximum wall half-width; perspective fit.",
+      "evidence": "photo_estimate",
+      "uncertaintyMeters": 2,
+      "uncertaintyStatus": "manual_fit_range_not_statistical",
+      "sourceMeasurementIds": [],
+      "status": "provisional",
+      "scope": "primary_architecture",
+      "notes": "Stage 2 interpretation only. Does not modify or approve the survey record."
+    },
+    {
+      "id": "plinth.westExtension",
+      "valueMeters": 5,
+      "sourceImage": "Mitra PDF24/p18; Ganguly Plate XXI/PDF528",
+      "fittingMethod": "Only visible western connection apron; conservative partial extent, not total sanctuary platform footprint.",
+      "evidence": "photo_estimate",
+      "uncertaintyMeters": 3,
+      "uncertaintyStatus": "manual_fit_range_not_statistical",
+      "sourceMeasurementIds": [],
+      "status": "provisional",
+      "scope": "primary_architecture",
+      "notes": "Stage 2 interpretation only. Does not modify or approve the survey record."
+    },
+    {
+      "id": "plinth.registerLip",
+      "valueMeters": 0.25,
+      "sourceImage": "Mitra PDF51/p45",
+      "fittingMethod": "Profile relief fitted against reference wheel diameter; shadows indicate distinct ledges.",
+      "evidence": "photo_estimate",
+      "uncertaintyMeters": 0.12,
+      "uncertaintyStatus": "manual_fit_range_not_statistical",
+      "sourceMeasurementIds": [],
+      "status": "provisional",
+      "scope": "primary_architecture",
+      "notes": "Stage 2 interpretation only. Does not modify or approve the survey record."
+    },
+    {
+      "id": "door.width",
+      "valueMeters": 2.8,
+      "sourceImage": "Mitra PDF22/p16; PDF57/p51",
+      "fittingMethod": "Opening / central raha facade width ≈0.424. Visual manual ratio fit, not using people as a scale.",
+      "evidence": "photo_estimate",
+      "uncertaintyMeters": 0.6,
+      "uncertaintyStatus": "manual_fit_range_not_statistical",
+      "sourceMeasurementIds": [],
+      "status": "provisional",
+      "scope": "primary_architecture",
+      "notes": "Stage 2 interpretation only. Does not modify or approve the survey record."
+    },
+    {
+      "id": "door.height",
+      "valueMeters": 5.3,
+      "sourceImage": "Mitra PDF22/p16",
+      "fittingMethod": "Opening / wall height ≈0.437; source perspective increases uncertainty.",
+      "evidence": "photo_estimate",
+      "uncertaintyMeters": 1,
+      "uncertaintyStatus": "manual_fit_range_not_statistical",
+      "sourceMeasurementIds": [],
+      "status": "provisional",
+      "scope": "primary_architecture",
+      "notes": "Stage 2 interpretation only. Does not modify or approve the survey record."
+    },
+    {
+      "id": "door.depth",
+      "valueMeters": 1.2,
+      "sourceImage": "Mitra PDF57/p51",
+      "fittingMethod": "Receding jamb depth inferred from nested facets; interior blocked. Unseen depth approximate.",
+      "evidence": "photo_estimate",
+      "uncertaintyMeters": 0.6,
+      "uncertaintyStatus": "manual_fit_range_not_statistical",
+      "sourceMeasurementIds": [],
+      "status": "provisional",
+      "scope": "primary_architecture",
+      "notes": "Stage 2 interpretation only. Does not modify or approve the survey record."
+    },
+    {
+      "id": "door.frameWidth",
+      "valueMeters": 0.75,
+      "sourceImage": "Mitra PDF57/p51",
+      "fittingMethod": "Eight jamb facets occupy ~0.27 opening width in photographed reveal.",
+      "evidence": "photo_estimate",
+      "uncertaintyMeters": 0.25,
+      "uncertaintyStatus": "manual_fit_range_not_statistical",
+      "sourceMeasurementIds": [],
+      "status": "provisional",
+      "scope": "primary_architecture",
+      "notes": "Stage 2 interpretation only. Does not modify or approve the survey record."
+    },
+    {
+      "id": "door.northWidth",
+      "valueMeters": 2.6,
+      "sourceImage": "Mitra PDF54/p48; Ganguly Plate XXI/PDF528",
+      "fittingMethod": "Independent provisional opening fit; partly preserved northern doorway; no copied east ornaments.",
+      "evidence": "photo_estimate",
+      "uncertaintyMeters": 0.8,
+      "uncertaintyStatus": "manual_fit_range_not_statistical",
+      "sourceMeasurementIds": [],
+      "status": "provisional",
+      "scope": "primary_architecture",
+      "notes": "Stage 2 interpretation only. Does not modify or approve the survey record."
+    },
+    {
+      "id": "door.northHeight",
+      "valueMeters": 4.9,
+      "sourceImage": "Ganguly Plate XXI/PDF528; Mitra PDF54/p48",
+      "fittingMethod": "Independent side-elevation fit to wall height; historical conservation obscures original opening.",
+      "evidence": "photo_estimate",
+      "uncertaintyMeters": 1.1,
+      "uncertaintyStatus": "manual_fit_range_not_statistical",
+      "sourceMeasurementIds": [],
+      "status": "provisional",
+      "scope": "primary_architecture",
+      "notes": "Stage 2 interpretation only. Does not modify or approve the survey record."
+    },
+    {
+      "id": "door.southWidth",
+      "valueMeters": 2.7,
+      "sourceImage": "Ganguly Plate XXII/PDF532; Mitra PDF45/p39",
+      "fittingMethod": "Independent southern opening fit; original ornaments omitted, conservation remains unresolved.",
+      "evidence": "photo_estimate",
+      "uncertaintyMeters": 0.8,
+      "uncertaintyStatus": "manual_fit_range_not_statistical",
+      "sourceMeasurementIds": [],
+      "status": "provisional",
+      "scope": "primary_architecture",
+      "notes": "Stage 2 interpretation only. Does not modify or approve the survey record."
+    },
+    {
+      "id": "door.southHeight",
+      "valueMeters": 5.1,
+      "sourceImage": "Ganguly Plate XXII/PDF532",
+      "fittingMethod": "Independent historical elevation ratio; no assumption of identical current preservation.",
+      "evidence": "photo_estimate",
+      "uncertaintyMeters": 1.1,
+      "uncertaintyStatus": "manual_fit_range_not_statistical",
+      "sourceMeasurementIds": [],
+      "status": "provisional",
+      "scope": "primary_architecture",
+      "notes": "Stage 2 interpretation only. Does not modify or approve the survey record."
+    },
+    {
+      "id": "stairs.width",
+      "valueMeters": 7.2,
+      "sourceImage": "Mitra PDF22/p16; PDF45/p39",
+      "fittingMethod": "Main flight width / central facade width ≈1.09; not detached-hall staircase.",
+      "evidence": "photo_estimate",
+      "uncertaintyMeters": 1.4,
+      "uncertaintyStatus": "manual_fit_range_not_statistical",
+      "sourceMeasurementIds": [],
+      "status": "provisional",
+      "scope": "primary_architecture",
+      "notes": "Stage 2 interpretation only. Does not modify or approve the survey record."
+    },
+    {
+      "id": "stairs.run",
+      "valueMeters": 10.4,
+      "sourceImage": "Mitra PDF45/p39; Ganguly Plate XXIV/PDF554",
+      "fittingMethod": "Manual approach footprint fit; near steps partly hidden by detached hall.",
+      "evidence": "photo_estimate",
+      "uncertaintyMeters": 2.2,
+      "uncertaintyStatus": "manual_fit_range_not_statistical",
+      "sourceMeasurementIds": [],
+      "status": "provisional",
+      "scope": "primary_architecture",
+      "notes": "Stage 2 interpretation only. Does not modify or approve the survey record."
+    },
+    {
+      "id": "stairs.northRun",
+      "valueMeters": 9.2,
+      "sourceImage": "Ganguly Plate XXII/PDF532; Plate XXIV/PDF554",
+      "fittingMethod": "Independent provisional north approach run from plan outline, not measured counterpart of east.",
+      "evidence": "photo_estimate",
+      "uncertaintyMeters": 2.4,
+      "uncertaintyStatus": "manual_fit_range_not_statistical",
+      "sourceMeasurementIds": [],
+      "status": "provisional",
+      "scope": "primary_architecture",
+      "notes": "Stage 2 interpretation only. Does not modify or approve the survey record."
+    },
+    {
+      "id": "stairs.southRun",
+      "valueMeters": 10,
+      "sourceImage": "Ganguly Plate XXII/PDF532; Mitra PDF45/p39",
+      "fittingMethod": "South stair footprint fit; conservation modifications unresolved.",
+      "evidence": "photo_estimate",
+      "uncertaintyMeters": 2.4,
+      "uncertaintyStatus": "manual_fit_range_not_statistical",
+      "sourceMeasurementIds": [],
+      "status": "provisional",
+      "scope": "primary_architecture",
+      "notes": "Stage 2 interpretation only. Does not modify or approve the survey record."
+    },
+    {
+      "id": "stairs.riseTarget",
+      "valueMeters": 0.3,
+      "sourceImage": "Mitra PDF22/p16",
+      "fittingMethod": "Visible tread rhythm estimated independently of human scale; integer count derived for total plinth height, not claimed historic count.",
+      "evidence": "photo_estimate",
+      "uncertaintyMeters": 0.07,
+      "uncertaintyStatus": "manual_fit_range_not_statistical",
+      "sourceMeasurementIds": [],
+      "status": "provisional",
+      "scope": "primary_architecture",
+      "notes": "Stage 2 interpretation only. Does not modify or approve the survey record."
+    },
+    {
+      "id": "roof.halfBase",
+      "valueMeters": 16,
+      "sourceImage": "Mitra PDF22/p16",
+      "fittingMethod": "Bottom eave envelope ~1.053 maximum wall half-width; manual silhouette fit.",
+      "evidence": "photo_estimate",
+      "uncertaintyMeters": 1.5,
+      "uncertaintyStatus": "manual_fit_range_not_statistical",
+      "sourceMeasurementIds": [],
+      "status": "provisional",
+      "scope": "primary_architecture",
+      "notes": "Stage 2 interpretation only. Does not modify or approve the survey record."
+    },
+    {
+      "id": "roof.group1Top",
+      "valueMeters": 10.6,
+      "sourceImage": "Mitra PDF22/p16; PDF45/p39",
+      "fittingMethod": "First potala top / lower eave half-width ≈0.663.",
+      "evidence": "photo_estimate",
+      "uncertaintyMeters": 1.2,
+      "uncertaintyStatus": "manual_fit_range_not_statistical",
+      "sourceMeasurementIds": [],
+      "status": "provisional",
+      "scope": "primary_architecture",
+      "notes": "Stage 2 interpretation only. Does not modify or approve the survey record."
+    },
+    {
+      "id": "roof.group2Base",
+      "valueMeters": 10.8,
+      "sourceImage": "Mitra PDF22/p16",
+      "fittingMethod": "Second eave partly overhangs first kanti; manual silhouette ratio.",
+      "evidence": "photo_estimate",
+      "uncertaintyMeters": 1,
+      "uncertaintyStatus": "manual_fit_range_not_statistical",
+      "sourceMeasurementIds": [],
+      "status": "provisional",
+      "scope": "primary_architecture",
+      "notes": "Stage 2 interpretation only. Does not modify or approve the survey record."
+    },
+    {
+      "id": "roof.group2Top",
+      "valueMeters": 6.6,
+      "sourceImage": "Mitra PDF22/p16",
+      "fittingMethod": "Second group top / first base ≈0.413.",
+      "evidence": "photo_estimate",
+      "uncertaintyMeters": 0.8,
+      "uncertaintyStatus": "manual_fit_range_not_statistical",
+      "sourceMeasurementIds": [],
+      "status": "provisional",
+      "scope": "primary_architecture",
+      "notes": "Stage 2 interpretation only. Does not modify or approve the survey record."
+    },
+    {
+      "id": "roof.group3Base",
+      "valueMeters": 6.8,
+      "sourceImage": "Mitra PDF22/p16",
+      "fittingMethod": "Third group eave / first base ≈0.425.",
+      "evidence": "photo_estimate",
+      "uncertaintyMeters": 0.8,
+      "uncertaintyStatus": "manual_fit_range_not_statistical",
+      "sourceMeasurementIds": [],
+      "status": "provisional",
+      "scope": "primary_architecture",
+      "notes": "Stage 2 interpretation only. Does not modify or approve the survey record."
+    },
+    {
+      "id": "roof.group3Top",
+      "valueMeters": 3.9,
+      "sourceImage": "Mitra PDF22/p16",
+      "fittingMethod": "Top roof square / first eave half-width ≈0.244.",
+      "evidence": "photo_estimate",
+      "uncertaintyMeters": 0.7,
+      "uncertaintyStatus": "manual_fit_range_not_statistical",
+      "sourceMeasurementIds": [],
+      "status": "provisional",
+      "scope": "primary_architecture",
+      "notes": "Stage 2 interpretation only. Does not modify or approve the survey record."
+    },
+    {
+      "id": "roof.lip",
+      "valueMeters": 0.26,
+      "sourceImage": "Mitra PDF22/p16; PDF45/p39",
+      "fittingMethod": "Small individual eave shadow ledges fitted to silhouette; not equal historical offsets.",
+      "evidence": "photo_estimate",
+      "uncertaintyMeters": 0.1,
+      "uncertaintyStatus": "manual_fit_range_not_statistical",
+      "sourceMeasurementIds": [],
+      "status": "provisional",
+      "scope": "primary_architecture",
+      "notes": "Stage 2 interpretation only. Does not modify or approve the survey record."
+    },
+    {
+      "id": "crown.radius",
+      "valueMeters": 3.8,
+      "sourceImage": "Mitra PDF22/p16; PDF45/p39",
+      "fittingMethod": "Maximum surviving bell radius / bottom roof half-width ≈0.238.",
+      "evidence": "photo_estimate",
+      "uncertaintyMeters": 0.7,
+      "uncertaintyStatus": "manual_fit_range_not_statistical",
+      "sourceMeasurementIds": [],
+      "status": "provisional",
+      "scope": "primary_architecture",
+      "notes": "Stage 2 interpretation only. Does not modify or approve the survey record."
+    },
+    {
+      "id": "wheel.diameter",
+      "valueMeters": 2.9464,
+      "sourceImage": "Ganguly PDF542/p447; Plate XXIII/PDF540; Mitra PDF51/p45",
+      "fittingMethod": "Historical transfer: selected wheel description only; identity and location not established. Modern applicability remains provisional.",
+      "evidence": "proportional_inference",
+      "uncertaintyMeters": null,
+      "uncertaintyStatus": "not_quantified",
+      "sourceMeasurementIds": [
+        "WHEEL-REFERENCE.diameter.G447"
+      ],
+      "status": "provisional",
+      "scope": "primary_architecture",
+      "notes": "Stage 2 interpretation only. Does not modify or approve the survey record."
+    },
+    {
+      "id": "wheel.hubDiameter",
+      "valueMeters": 0.5588,
+      "sourceImage": "Ganguly PDF542/p447; Plate XXIII/PDF540; Mitra PDF51/p45",
+      "fittingMethod": "Historical transfer: selected wheel description only; identity and location not established. Modern applicability remains provisional.",
+      "evidence": "proportional_inference",
+      "uncertaintyMeters": null,
+      "uncertaintyStatus": "not_quantified",
+      "sourceMeasurementIds": [
+        "WHEEL-REFERENCE.hubDiameter.G447"
+      ],
+      "status": "provisional",
+      "scope": "primary_architecture",
+      "notes": "Stage 2 interpretation only. Does not modify or approve the survey record."
+    },
+    {
+      "id": "wheel.axleDiameter",
+      "valueMeters": 0.2286,
+      "sourceImage": "Ganguly PDF542/p447; Plate XXIII/PDF540; Mitra PDF51/p45",
+      "fittingMethod": "Historical transfer: selected wheel description only; identity and location not established. Modern applicability remains provisional.",
+      "evidence": "proportional_inference",
+      "uncertaintyMeters": null,
+      "uncertaintyStatus": "not_quantified",
+      "sourceMeasurementIds": [
+        "WHEEL-REFERENCE.axleDiameter.G447"
+      ],
+      "status": "provisional",
+      "scope": "primary_architecture",
+      "notes": "Stage 2 interpretation only. Does not modify or approve the survey record."
+    },
+    {
+      "id": "wheel.axleProjection",
+      "valueMeters": 0.2794,
+      "sourceImage": "Ganguly PDF542/p447; Plate XXIII/PDF540; Mitra PDF51/p45",
+      "fittingMethod": "Historical transfer: selected wheel description only; identity and location not established. Modern applicability remains provisional.",
+      "evidence": "proportional_inference",
+      "uncertaintyMeters": null,
+      "uncertaintyStatus": "not_quantified",
+      "sourceMeasurementIds": [
+        "WHEEL-REFERENCE.axleProjection.G447"
+      ],
+      "status": "provisional",
+      "scope": "primary_architecture",
+      "notes": "Stage 2 interpretation only. Does not modify or approve the survey record."
+    },
+    {
+      "id": "wheel.rimWidth",
+      "valueMeters": 0.2032,
+      "sourceImage": "Ganguly PDF542/p447; Plate XXIII/PDF540; Mitra PDF51/p45",
+      "fittingMethod": "Historical transfer: selected wheel description only; identity and location not established. Modern applicability remains provisional.",
+      "evidence": "proportional_inference",
+      "uncertaintyMeters": null,
+      "uncertaintyStatus": "not_quantified",
+      "sourceMeasurementIds": [
+        "WHEEL-REFERENCE.rimWidth.G447"
+      ],
+      "status": "provisional",
+      "scope": "primary_architecture",
+      "notes": "Stage 2 interpretation only. Does not modify or approve the survey record."
+    },
+    {
+      "id": "wheel.medallionDiameter",
+      "valueMeters": 0.142875,
+      "sourceImage": "Ganguly PDF542/p447; Plate XXIII/PDF540; Mitra PDF51/p45",
+      "fittingMethod": "Historical transfer: selected wheel description only; identity and location not established. Modern applicability remains provisional.",
+      "evidence": "proportional_inference",
+      "uncertaintyMeters": null,
+      "uncertaintyStatus": "not_quantified",
+      "sourceMeasurementIds": [
+        "WHEEL-REFERENCE.spokeMedallionDiameter.G447"
+      ],
+      "status": "provisional",
+      "scope": "primary_architecture",
+      "notes": "Stage 2 interpretation only. Does not modify or approve the survey record."
+    },
+    {
+      "id": "wheel.depth",
+      "valueMeters": 0.22,
+      "sourceImage": "Mitra PDF51/p45; user P2",
+      "fittingMethod": "Rim depth fitted from oblique side silhouette; not documented width direction.",
+      "evidence": "photo_estimate",
+      "uncertaintyMeters": 0.1,
+      "uncertaintyStatus": "manual_fit_range_not_statistical",
+      "sourceMeasurementIds": [],
+      "status": "provisional",
+      "scope": "primary_architecture",
+      "notes": "Stage 2 interpretation only. Does not modify or approve the survey record."
+    },
+    {
+      "id": "wheel.spokeWidth",
+      "valueMeters": 0.27,
+      "sourceImage": "Mitra PDF51/p45; user P2",
+      "fittingMethod": "Broad diamond spoke maximum ~0.092 wheel diameter.",
+      "evidence": "photo_estimate",
+      "uncertaintyMeters": 0.07,
+      "uncertaintyStatus": "manual_fit_range_not_statistical",
+      "sourceMeasurementIds": [],
+      "status": "provisional",
+      "scope": "primary_architecture",
+      "notes": "Stage 2 interpretation only. Does not modify or approve the survey record."
+    },
+    {
+      "id": "wheel.thinWidth",
+      "valueMeters": 0.046,
+      "sourceImage": "Mitra PDF51/p45",
+      "fittingMethod": "Thin spoke width ~0.016 wheel diameter.",
+      "evidence": "photo_estimate",
+      "uncertaintyMeters": 0.02,
+      "uncertaintyStatus": "manual_fit_range_not_statistical",
+      "sourceMeasurementIds": [],
+      "status": "provisional",
+      "scope": "primary_architecture",
+      "notes": "Stage 2 interpretation only. Does not modify or approve the survey record."
+    },
+    {
+      "id": "wheel.studyX",
+      "valueMeters": 5,
+      "sourceImage": "Mitra PDF51/p45; Ganguly Plate XXIII/PDF540",
+      "fittingMethod": "Display-only representative attachment on southern platform; this is NOT a surveyed surviving wheel location.",
+      "evidence": "photo_estimate",
+      "uncertaintyMeters": null,
+      "uncertaintyStatus": "not_quantified",
+      "sourceMeasurementIds": [],
+      "status": "provisional",
+      "scope": "primary_architecture",
+      "notes": "Stage 2 interpretation only. Does not modify or approve the survey record."
+    }
+  ],
+  "profiles": {
+    "pidha": {
+      "sourceImage": "Mitra PDF22/p16, PDF45/p39",
+      "fittingMethod": "Manual stepped eave profile matched to shadow-band silhouette; normalized height/outset fractions. No carved motifs invented.",
+      "uncertaintyStatus": "not_quantified",
+      "points": [
+        [
+          0,
+          -0.5
+        ],
+        [
+          0.1,
+          -0.5
+        ],
+        [
+          0.16,
+          0.25
+        ],
+        [
+          0.24,
+          1
+        ],
+        [
+          0.4,
+          1
+        ],
+        [
+          0.52,
+          0.55
+        ],
+        [
+          0.6,
+          0.55
+        ],
+        [
+          0.7,
+          0
+        ],
+        [
+          1,
+          -0.35
+        ]
+      ]
+    },
+    "moulding": {
+      "sourceImage": "Mitra PDF47/p41; PDF51/p45",
+      "fittingMethod": "Manual geometric ledge/cavetto abstraction of visible architectural bands; normalized fractions.",
+      "uncertaintyStatus": "not_quantified",
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          0.12,
+          0.45
+        ],
+        [
+          0.22,
+          1
+        ],
+        [
+          0.35,
+          1
+        ],
+        [
+          0.48,
+          0.55
+        ],
+        [
+          0.65,
+          0.2
+        ],
+        [
+          0.78,
+          0.45
+        ],
+        [
+          0.9,
+          0.45
+        ],
+        [
+          1,
+          0
+        ]
+      ]
+    },
+    "crown": {
+      "sourceImage": "Mitra PDF22/p16; PDF45/p39",
+      "fittingMethod": "Manual silhouette fit of neck, bell, amla and truncated khapuri; radius fractions vs maximum crown radius. Missing kalasa not restored.",
+      "uncertaintyStatus": "not_quantified",
+      "points": [
+        [
+          0,
+          0.65
+        ],
+        [
+          0.05,
+          0.72
+        ],
+        [
+          0.12,
+          0.52
+        ],
+        [
+          0.2,
+          0.52
+        ],
+        [
+          0.22,
+          1
+        ],
+        [
+          0.29,
+          1
+        ],
+        [
+          0.34,
+          0.94
+        ],
+        [
+          0.4,
+          0.84
+        ],
+        [
+          0.47,
+          0.7
+        ],
+        [
+          0.53,
+          0.55
+        ],
+        [
+          0.57,
+          0.42
+        ],
+        [
+          0.62,
+          0.42
+        ],
+        [
+          0.66,
+          0.69
+        ],
+        [
+          0.72,
+          0.76
+        ],
+        [
+          0.78,
+          0.69
+        ],
+        [
+          0.82,
+          0.46
+        ],
+        [
+          0.88,
+          0.44
+        ],
+        [
+          0.91,
+          0.56
+        ],
+        [
+          0.96,
+          0.55
+        ],
+        [
+          1,
+          0.4
+        ]
+      ]
+    }
+  },
+  "roofCourses": [
+    {
+      "group": 1,
+      "count": 6,
+      "heightFractions": [
+        0.19,
+        0.18,
+        0.17,
+        0.16,
+        0.155,
+        0.145
+      ],
+      "widthFractions": [
+        0,
+        0.2,
+        0.39,
+        0.56,
+        0.72,
+        0.87,
+        1
+      ],
+      "sourceImage": "Mitra PDF22/p16; Ganguly PDF556/p459",
+      "fittingMethod": "Counts historical 6/6/5; unequal height and setback fractions manually fitted to visible silhouette. Perspective prevents exact individual measurement.",
+      "uncertaintyStatus": "not_quantified"
+    },
+    {
+      "group": 2,
+      "count": 6,
+      "heightFractions": [
+        0.2,
+        0.18,
+        0.17,
+        0.16,
+        0.15,
+        0.14
+      ],
+      "widthFractions": [
+        0,
+        0.21,
+        0.4,
+        0.58,
+        0.74,
+        0.88,
+        1
+      ],
+      "sourceImage": "Mitra PDF22/p16; Ganguly PDF556/p459",
+      "fittingMethod": "Counts historical 6/6/5; unequal height and setback fractions manually fitted to visible silhouette. Perspective prevents exact individual measurement.",
+      "uncertaintyStatus": "not_quantified"
+    },
+    {
+      "group": 3,
+      "count": 5,
+      "heightFractions": [
+        0.23,
+        0.215,
+        0.2,
+        0.185,
+        0.17
+      ],
+      "widthFractions": [
+        0,
+        0.25,
+        0.47,
+        0.67,
+        0.85,
+        1
+      ],
+      "sourceImage": "Mitra PDF22/p16; Ganguly PDF556/p459",
+      "fittingMethod": "Counts historical 6/6/5; unequal height and setback fractions manually fitted to visible silhouette. Perspective prevents exact individual measurement.",
+      "uncertaintyStatus": "not_quantified"
+    }
+  ],
+  "fitLimitations": [
+    "Manual silhouette and plan-shape fitting, not calibrated photogrammetry.",
+    "Source images are perspective/partly occluded. No invented metric control points.",
+    "Repeated side projections are a provisional architectural symmetry assumption; no mirrored sculptural damage invented.",
+    "Western apron is partial; whole sanctuary remains and detached hall are outside this implementation."
+  ]
+}

@@ -1,0 +1,1828 @@
+{
+  "schemaVersion": 1,
+  "pdfPageIndexConvention": "zero-based",
+  "status": "stage_1_evidence_review_ready_with_blockers",
+  "coordinateSystem": {
+    "units": "metres",
+    "east": "+X",
+    "up": "+Y",
+    "north": "-Z",
+    "origin": "Jagamohana centre projected onto site datum"
+  },
+  "components": [
+    {
+      "id": "JAG",
+      "parentId": null,
+      "name": "Jagamohana",
+      "measurementIds": [
+        "JAG.exteriorWidth",
+        "JAG.exteriorDepth",
+        "JAG.overallHeight",
+        "JAG.interiorWidth",
+        "JAG.westConnectionDoorWidth.G442",
+        "JAG.roofTotalHeight.G459",
+        "JAG.summedOverallHeight.G460",
+        "JAG.theodoliteOverallHeight.G461",
+        "JAG.theodoliteBaseline.G460"
+      ],
+      "sourceReferences": [
+        "docs/GEOMETRY_SPECIFICATION.md"
+      ],
+      "verificationStatus": "unverified",
+      "meshStatus": "not_started",
+      "placement": {
+        "xMeasurementId": null,
+        "yMeasurementId": null,
+        "zMeasurementId": null,
+        "status": "unresolved"
+      }
+    },
+    {
+      "id": "PLINTH",
+      "parentId": null,
+      "name": "Shared platform",
+      "measurementIds": [
+        "PLINTH.height",
+        "PLINTH.width",
+        "PLINTH.depth",
+        "PLINTH.westExtent",
+        "PLINTH.eastExtent",
+        "PLINTH.basementHeight.G444",
+        "PLINTH.lowerTalaHeight.G444",
+        "PLINTH.upperTalaHeight.G444",
+        "PLINTH.combinedTalaHeight.G444",
+        "PLINTH.upperSurfaceGroundLevel.G445",
+        "PLINTH.terraceWidthMinimum.G445",
+        "PLINTH.terraceWidthMaximum.G445",
+        "PLINTH.lowerJanghaHeight.G445",
+        "PLINTH.lowerBarandiHeight.G445",
+        "PLINTH.bandhanaHeight.G445",
+        "PLINTH.upperBarandiHeight.G445",
+        "PLINTH.upperJanghaHeight.G445",
+        "PLINTH.lowerTalaTotal.G445",
+        "PLINTH.lowerTalaHeight.G460",
+        "PLINTH.upperTalaHeight.G460"
+      ],
+      "sourceReferences": [
+        "docs/GEOMETRY_SPECIFICATION.md"
+      ],
+      "verificationStatus": "unverified",
+      "meshStatus": "not_started",
+      "placement": {
+        "xMeasurementId": null,
+        "yMeasurementId": null,
+        "zMeasurementId": null,
+        "status": "unresolved"
+      }
+    },
+    {
+      "id": "JAG-WALL",
+      "parentId": "JAG",
+      "name": "Pancha-ratha walls",
+      "measurementIds": [
+        "JAG-WALL.height",
+        "JAG-WALL.rahaWidth",
+        "JAG-WALL.rahaDepth",
+        "JAG-WALL.anurathaWidth",
+        "JAG-WALL.anurathaDepth",
+        "JAG-WALL.kanikaWidth",
+        "JAG-WALL.kanikaDepth",
+        "JAG-WALL.recessDepth",
+        "JAG-WALL.lowerJanghaHeight.G458",
+        "JAG-WALL.lowerBarandiHeight.G458",
+        "JAG-WALL.bandhanaHeight.G458",
+        "JAG-WALL.upperBarandiHeight.G458",
+        "JAG-WALL.upperJanghaHeight.G458",
+        "JAG-WALL.badaTotalHeight.G458"
+      ],
+      "sourceReferences": [
+        "docs/GEOMETRY_SPECIFICATION.md"
+      ],
+      "verificationStatus": "unverified",
+      "meshStatus": "not_started",
+      "placement": {
+        "xMeasurementId": null,
+        "yMeasurementId": null,
+        "zMeasurementId": null,
+        "status": "unresolved"
+      }
+    },
+    {
+      "id": "JAG-CROWN",
+      "parentId": "JAG",
+      "name": "Surviving crown",
+      "measurementIds": [
+        "JAG-CROWN.height",
+        "JAG-CROWN.neckRadius",
+        "JAG-CROWN.bellRadius",
+        "JAG-CROWN.capRadius",
+        "JAG-CROWN.combinedHeight.G460"
+      ],
+      "sourceReferences": [
+        "docs/GEOMETRY_SPECIFICATION.md"
+      ],
+      "verificationStatus": "unverified",
+      "meshStatus": "not_started",
+      "placement": {
+        "xMeasurementId": null,
+        "yMeasurementId": null,
+        "zMeasurementId": null,
+        "status": "unresolved"
+      }
+    },
+    {
+      "id": "JAG-DOOR-E",
+      "parentId": "JAG",
+      "name": "East doorway",
+      "measurementIds": [
+        "JAG-DOOR-E.width",
+        "JAG-DOOR-E.height",
+        "JAG-DOOR-E.depth",
+        "JAG-DOOR-E.jambWidth"
+      ],
+      "sourceReferences": [
+        "docs/GEOMETRY_SPECIFICATION.md"
+      ],
+      "verificationStatus": "unverified",
+      "meshStatus": "not_started",
+      "placement": {
+        "xMeasurementId": null,
+        "yMeasurementId": null,
+        "zMeasurementId": null,
+        "status": "unresolved"
+      }
+    },
+    {
+      "id": "WHEEL-REFERENCE",
+      "parentId": "PLINTH",
+      "name": "Unlocated reference wheel",
+      "measurementIds": [
+        "WHEEL-REFERENCE.diameter",
+        "WHEEL-REFERENCE.hubRadius",
+        "WHEEL-REFERENCE.axleProjection",
+        "WHEEL-REFERENCE.rimWidth",
+        "WHEEL-REFERENCE.rimDepth",
+        "WHEEL-REFERENCE.broadSpokeWidth",
+        "WHEEL-REFERENCE.narrowSpokeWidth",
+        "WHEEL-REFERENCE.diameter.G447",
+        "WHEEL-REFERENCE.rimWidth.G447",
+        "WHEEL-REFERENCE.hubDiameter.G447",
+        "WHEEL-REFERENCE.axleDiameter.G447",
+        "WHEEL-REFERENCE.axleProjection.G447",
+        "WHEEL-REFERENCE.exposedSpokeLength.G447",
+        "WHEEL-REFERENCE.spokeMedallionDiameter.G447"
+      ],
+      "sourceReferences": [
+        "docs/GEOMETRY_SPECIFICATION.md"
+      ],
+      "verificationStatus": "unverified",
+      "meshStatus": "not_started",
+      "placement": {
+        "xMeasurementId": null,
+        "yMeasurementId": null,
+        "zMeasurementId": null,
+        "status": "unresolved"
+      }
+    },
+    {
+      "id": "NATA",
+      "parentId": null,
+      "name": "Detached roofless hall",
+      "measurementIds": [
+        "NATA.width",
+        "NATA.depth",
+        "NATA.height",
+        "NATA.separationFromJagamohana",
+        "NATA.externalSquareSideExcludingStairs.G466",
+        "NATA.exposedBasementHeight.G467",
+        "NATA.pavementProjection.G468",
+        "NATA.lowerPlinthHeight.G468",
+        "NATA.middlePlinthHeight.G468",
+        "NATA.upperPlinthHeight.G469",
+        "NATA.wallExteriorSquareSide.G470",
+        "NATA.wallInteriorEW.G470",
+        "NATA.wallInteriorNS.G470",
+        "NATA.wallSetback.G470",
+        "NATA.upperPlinthSetbackLowerBound.G469"
+      ],
+      "sourceReferences": [
+        "docs/GEOMETRY_SPECIFICATION.md"
+      ],
+      "verificationStatus": "unverified",
+      "meshStatus": "not_started",
+      "placement": {
+        "xMeasurementId": null,
+        "yMeasurementId": null,
+        "zMeasurementId": null,
+        "status": "unresolved"
+      }
+    },
+    {
+      "id": "NATA-PILLAR",
+      "parentId": "NATA",
+      "name": "Reference pillar - placement unresolved",
+      "measurementIds": [
+        "NATA-PILLAR.height",
+        "NATA-PILLAR.width",
+        "NATA-PILLAR.depth",
+        "NATA-PILLAR.capitalHeight",
+        "NATA-PILLAR.clearGapMinimum.G471",
+        "NATA-PILLAR.clearGapMaximum.G471",
+        "NATA-PILLAR.wallGapMinimum.G471",
+        "NATA-PILLAR.wallGapMaximum.G471",
+        "NATA-PILLAR.bandhanaHeight.G471",
+        "NATA-PILLAR.baseToBandhanaTop.G471",
+        "NATA-PILLAR.tableRow1Side1.G471",
+        "NATA-PILLAR.tableRow1Side2.G471",
+        "NATA-PILLAR.tableRow2Side1.G471",
+        "NATA-PILLAR.tableRow2Side2.G471",
+        "NATA-PILLAR.tableRow3Side1.G471",
+        "NATA-PILLAR.tableRow3Side2.G471",
+        "NATA-PILLAR.tableRow4Side1.G471",
+        "NATA-PILLAR.tableRow4Side2.G471"
+      ],
+      "sourceReferences": [
+        "docs/GEOMETRY_SPECIFICATION.md"
+      ],
+      "verificationStatus": "unverified",
+      "meshStatus": "not_started",
+      "placement": {
+        "xMeasurementId": null,
+        "yMeasurementId": null,
+        "zMeasurementId": null,
+        "status": "unresolved"
+      }
+    },
+    {
+      "id": "SANCTUARY",
+      "parentId": null,
+      "name": "Western sanctuary remains",
+      "measurementIds": [
+        "SANCTUARY.width",
+        "SANCTUARY.depth",
+        "SANCTUARY.remainingHeight",
+        "SANCTUARY.connectionLength",
+        "SANCTUARY.interiorSquareSide.G442",
+        "SANCTUARY.wallHeightAtSurvey.G442",
+        "SANCTUARY.floorSlabThickness.G442",
+        "SANCTUARY.throneHeight.G442",
+        "SANCTUARY.innerCorniceBaseLevel.G444",
+        "SANCTUARY.innerCorniceProjection.G444",
+        "SANCTUARY.innerCorniceGroupHeight.G444",
+        "SANCTUARY.northNicheStairWidth.G447",
+        "SANCTUARY.northTerraceExtent.G447",
+        "SANCTUARY.northSubroomSide1.G448",
+        "SANCTUARY.northSubroomSide2.G448",
+        "SANCTUARY.southTerraceExtent.G449",
+        "SANCTUARY.southSubroomSide1.G449",
+        "SANCTUARY.southSubroomSide2.G449",
+        "SANCTUARY.westTerraceExtent.G450",
+        "SANCTUARY.westSubroomEW.G450",
+        "SANCTUARY.westSubroomNS.G450",
+        "SANCTUARY.innerWallToWestTerraceEdge.G451",
+        "SANCTUARY.janghaHeight.G451"
+      ],
+      "sourceReferences": [
+        "docs/GEOMETRY_SPECIFICATION.md"
+      ],
+      "verificationStatus": "unverified",
+      "meshStatus": "not_started",
+      "placement": {
+        "xMeasurementId": null,
+        "yMeasurementId": null,
+        "zMeasurementId": null,
+        "status": "unresolved"
+      }
+    },
+    {
+      "id": "JAG-PABHAGA",
+      "parentId": "JAG-WALL",
+      "name": "PABHAGA",
+      "measurementIds": [
+        "JAG-PABHAGA.height",
+        "JAG-PABHAGA.projectionDepth"
+      ],
+      "sourceReferences": [
+        "docs/GEOMETRY_SPECIFICATION.md"
+      ],
+      "verificationStatus": "unverified",
+      "meshStatus": "not_started",
+      "placement": {
+        "xMeasurementId": null,
+        "yMeasurementId": null,
+        "zMeasurementId": null,
+        "status": "unresolved"
+      }
+    },
+    {
+      "id": "JAG-LOWER-JANGHA",
+      "parentId": "JAG-WALL",
+      "name": "LOWER-JANGHA",
+      "measurementIds": [
+        "JAG-LOWER-JANGHA.height",
+        "JAG-LOWER-JANGHA.projectionDepth"
+      ],
+      "sourceReferences": [
+        "docs/GEOMETRY_SPECIFICATION.md"
+      ],
+      "verificationStatus": "unverified",
+      "meshStatus": "not_started",
+      "placement": {
+        "xMeasurementId": null,
+        "yMeasurementId": null,
+        "zMeasurementId": null,
+        "status": "unresolved"
+      }
+    },
+    {
+      "id": "JAG-BANDHANA",
+      "parentId": "JAG-WALL",
+      "name": "BANDHANA",
+      "measurementIds": [
+        "JAG-BANDHANA.height",
+        "JAG-BANDHANA.projectionDepth"
+      ],
+      "sourceReferences": [
+        "docs/GEOMETRY_SPECIFICATION.md"
+      ],
+      "verificationStatus": "unverified",
+      "meshStatus": "not_started",
+      "placement": {
+        "xMeasurementId": null,
+        "yMeasurementId": null,
+        "zMeasurementId": null,
+        "status": "unresolved"
+      }
+    },
+    {
+      "id": "JAG-UPPER-JANGHA",
+      "parentId": "JAG-WALL",
+      "name": "UPPER-JANGHA",
+      "measurementIds": [
+        "JAG-UPPER-JANGHA.height",
+        "JAG-UPPER-JANGHA.projectionDepth"
+      ],
+      "sourceReferences": [
+        "docs/GEOMETRY_SPECIFICATION.md"
+      ],
+      "verificationStatus": "unverified",
+      "meshStatus": "not_started",
+      "placement": {
+        "xMeasurementId": null,
+        "yMeasurementId": null,
+        "zMeasurementId": null,
+        "status": "unresolved"
+      }
+    },
+    {
+      "id": "JAG-VARANDA",
+      "parentId": "JAG-WALL",
+      "name": "VARANDA",
+      "measurementIds": [
+        "JAG-VARANDA.height",
+        "JAG-VARANDA.projectionDepth"
+      ],
+      "sourceReferences": [
+        "docs/GEOMETRY_SPECIFICATION.md"
+      ],
+      "verificationStatus": "unverified",
+      "meshStatus": "not_started",
+      "placement": {
+        "xMeasurementId": null,
+        "yMeasurementId": null,
+        "zMeasurementId": null,
+        "status": "unresolved"
+      }
+    },
+    {
+      "id": "JAG-POTALA-1",
+      "parentId": "JAG",
+      "name": "Roof group 1",
+      "measurementIds": [
+        "JAG-POTALA-1.height",
+        "JAG-POTALA-1.baseWidth",
+        "JAG-POTALA-1.baseDepth",
+        "JAG-POTALA-1.courseRise",
+        "JAG-POTALA-1.courseOverhang",
+        "JAG-POTALA-1.kantiHeight",
+        "JAG-POTALA-1.height.G459",
+        "JAG-POTALA-1.kantiHeight.G459"
+      ],
+      "sourceReferences": [
+        "docs/GEOMETRY_SPECIFICATION.md"
+      ],
+      "verificationStatus": "unverified",
+      "meshStatus": "not_started",
+      "placement": {
+        "xMeasurementId": null,
+        "yMeasurementId": null,
+        "zMeasurementId": null,
+        "status": "unresolved"
+      }
+    },
+    {
+      "id": "JAG-POTALA-2",
+      "parentId": "JAG",
+      "name": "Roof group 2",
+      "measurementIds": [
+        "JAG-POTALA-2.height",
+        "JAG-POTALA-2.baseWidth",
+        "JAG-POTALA-2.baseDepth",
+        "JAG-POTALA-2.courseRise",
+        "JAG-POTALA-2.courseOverhang",
+        "JAG-POTALA-2.kantiHeight",
+        "JAG-POTALA-2.height.G459",
+        "JAG-POTALA-2.kantiHeight.G459"
+      ],
+      "sourceReferences": [
+        "docs/GEOMETRY_SPECIFICATION.md"
+      ],
+      "verificationStatus": "unverified",
+      "meshStatus": "not_started",
+      "placement": {
+        "xMeasurementId": null,
+        "yMeasurementId": null,
+        "zMeasurementId": null,
+        "status": "unresolved"
+      }
+    },
+    {
+      "id": "JAG-POTALA-3",
+      "parentId": "JAG",
+      "name": "Roof group 3",
+      "measurementIds": [
+        "JAG-POTALA-3.height",
+        "JAG-POTALA-3.baseWidth",
+        "JAG-POTALA-3.baseDepth",
+        "JAG-POTALA-3.courseRise",
+        "JAG-POTALA-3.courseOverhang",
+        "JAG-POTALA-3.kantiHeight",
+        "JAG-POTALA-3.height.G459"
+      ],
+      "sourceReferences": [
+        "docs/GEOMETRY_SPECIFICATION.md"
+      ],
+      "verificationStatus": "unverified",
+      "meshStatus": "not_started",
+      "placement": {
+        "xMeasurementId": null,
+        "yMeasurementId": null,
+        "zMeasurementId": null,
+        "status": "unresolved"
+      }
+    },
+    {
+      "id": "JAG-STAIR-E",
+      "parentId": "PLINTH",
+      "name": "E staircase",
+      "measurementIds": [
+        "JAG-STAIR-E.width",
+        "JAG-STAIR-E.rise",
+        "JAG-STAIR-E.run",
+        "JAG-STAIR-E.landingDepth",
+        "JAG-STAIR-E.totalHeight"
+      ],
+      "sourceReferences": [
+        "docs/GEOMETRY_SPECIFICATION.md"
+      ],
+      "verificationStatus": "unverified",
+      "meshStatus": "not_started",
+      "placement": {
+        "xMeasurementId": null,
+        "yMeasurementId": null,
+        "zMeasurementId": null,
+        "status": "unresolved"
+      }
+    },
+    {
+      "id": "JAG-STAIR-N",
+      "parentId": "PLINTH",
+      "name": "N staircase",
+      "measurementIds": [
+        "JAG-STAIR-N.width",
+        "JAG-STAIR-N.rise",
+        "JAG-STAIR-N.run",
+        "JAG-STAIR-N.landingDepth",
+        "JAG-STAIR-N.totalHeight"
+      ],
+      "sourceReferences": [
+        "docs/GEOMETRY_SPECIFICATION.md"
+      ],
+      "verificationStatus": "unverified",
+      "meshStatus": "not_started",
+      "placement": {
+        "xMeasurementId": null,
+        "yMeasurementId": null,
+        "zMeasurementId": null,
+        "status": "unresolved"
+      }
+    },
+    {
+      "id": "JAG-STAIR-S",
+      "parentId": "PLINTH",
+      "name": "S staircase",
+      "measurementIds": [
+        "JAG-STAIR-S.width",
+        "JAG-STAIR-S.rise",
+        "JAG-STAIR-S.run",
+        "JAG-STAIR-S.landingDepth",
+        "JAG-STAIR-S.totalHeight"
+      ],
+      "sourceReferences": [
+        "docs/GEOMETRY_SPECIFICATION.md"
+      ],
+      "verificationStatus": "unverified",
+      "meshStatus": "not_started",
+      "placement": {
+        "xMeasurementId": null,
+        "yMeasurementId": null,
+        "zMeasurementId": null,
+        "status": "unresolved"
+      }
+    },
+    {
+      "id": "SURYA-GANGULY-C9",
+      "parentId": null,
+      "name": "Historically recorded Surya figure",
+      "measurementIds": [
+        "SURYA-GANGULY-C9.overallHeight",
+        "SURYA-GANGULY-C9.width",
+        "SURYA-GANGULY-C9.depth",
+        "SURYA-GANGULY-C9.footToKnee",
+        "SURYA-GANGULY-C9.navelToBreast",
+        "SURYA-GANGULY-C9.eyeExtremitySpan",
+        "SURYA-GANGULY-C9.pedestalHeight"
+      ],
+      "sourceReferences": [
+        "Ganguly p.222 / PDF271"
+      ],
+      "verificationStatus": "unverified",
+      "meshStatus": "not_started",
+      "placement": {
+        "xMeasurementId": null,
+        "yMeasurementId": null,
+        "zMeasurementId": null,
+        "status": "unresolved"
+      }
+    },
+    {
+      "id": "JAG-E-RAHA-001-CARVING",
+      "parentId": "JAG-DOOR-E",
+      "name": "Unmeasured carving region JAG-E-RAHA-001",
+      "measurementIds": [
+        "JAG-E-RAHA-001-CARVING.width",
+        "JAG-E-RAHA-001-CARVING.height",
+        "JAG-E-RAHA-001-CARVING.reliefDepth"
+      ],
+      "sourceReferences": [
+        "Mitra p.50 / PDF56; user P5"
+      ],
+      "verificationStatus": "unverified",
+      "meshStatus": "not_started",
+      "placement": {
+        "status": "unresolved"
+      }
+    },
+    {
+      "id": "PLINTH-WHEEL-REF-001-CARVING",
+      "parentId": "WHEEL-REFERENCE",
+      "name": "Unmeasured carving region PLINTH-WHEEL-REF-001",
+      "measurementIds": [
+        "PLINTH-WHEEL-REF-001-CARVING.width",
+        "PLINTH-WHEEL-REF-001-CARVING.height",
+        "PLINTH-WHEEL-REF-001-CARVING.reliefDepth"
+      ],
+      "sourceReferences": [
+        "Mitra p.36 / PDF42; user P2"
+      ],
+      "verificationStatus": "unverified",
+      "meshStatus": "not_started",
+      "placement": {
+        "status": "unresolved"
+      }
+    },
+    {
+      "id": "NATA-PILLAR-REF-001-CARVING",
+      "parentId": "NATA-PILLAR",
+      "name": "Unmeasured carving region NATA-PILLAR-REF-001",
+      "measurementIds": [
+        "NATA-PILLAR-REF-001-CARVING.width",
+        "NATA-PILLAR-REF-001-CARVING.height",
+        "NATA-PILLAR-REF-001-CARVING.reliefDepth"
+      ],
+      "sourceReferences": [
+        "Mitra pp.64-66 / PDF70-72"
+      ],
+      "verificationStatus": "unverified",
+      "meshStatus": "not_started",
+      "placement": {
+        "status": "unresolved"
+      }
+    },
+    {
+      "id": "SURYA-GANGULY-C9-CARVING",
+      "parentId": "SURYA-GANGULY-C9",
+      "name": "Unmeasured carving region SURYA-GANGULY-C9",
+      "measurementIds": [
+        "SURYA-GANGULY-C9-CARVING.width",
+        "SURYA-GANGULY-C9-CARVING.height",
+        "SURYA-GANGULY-C9-CARVING.reliefDepth"
+      ],
+      "sourceReferences": [
+        "Ganguly p.222 / PDF271 (table, not photograph)"
+      ],
+      "verificationStatus": "unverified",
+      "meshStatus": "not_started",
+      "placement": {
+        "status": "unresolved"
+      }
+    },
+    {
+      "id": "ENCLOSURE",
+      "name": "Historical enclosure",
+      "parentId": null,
+      "measurementIds": [
+        "ENCLOSURE.length.G442",
+        "ENCLOSURE.width.G442",
+        "ENCLOSURE.formerWallHeight.G442",
+        "ENCLOSURE.formerWallThickness.G442"
+      ],
+      "sourceReferences": [
+        "docs/SOURCE_INDEX.md"
+      ],
+      "verificationStatus": "unverified",
+      "meshStatus": "not_started",
+      "placement": {
+        "xMeasurementId": null,
+        "yMeasurementId": null,
+        "zMeasurementId": null,
+        "status": "unresolved"
+      }
+    },
+    {
+      "id": "NATA-STAIR-E",
+      "name": "Detached hall eastern staircase",
+      "parentId": "NATA",
+      "measurementIds": [
+        "NATA-STAIR-E.extentNS.G467",
+        "NATA-STAIR-E.extentEW.G467"
+      ],
+      "sourceReferences": [
+        "docs/SOURCE_INDEX.md"
+      ],
+      "verificationStatus": "unverified",
+      "meshStatus": "not_started",
+      "placement": {
+        "xMeasurementId": null,
+        "yMeasurementId": null,
+        "zMeasurementId": null,
+        "status": "unresolved"
+      }
+    },
+    {
+      "id": "NATA-STAIR-N",
+      "name": "Detached hall northern staircase",
+      "parentId": "NATA",
+      "measurementIds": [
+        "NATA-STAIR-N.extentNS.G467",
+        "NATA-STAIR-N.extentEW.G467",
+        "NATA-STAIR-N.segmentOrdinate.G467",
+        "NATA-STAIR-N.riser.G467"
+      ],
+      "sourceReferences": [
+        "docs/SOURCE_INDEX.md"
+      ],
+      "verificationStatus": "unverified",
+      "meshStatus": "not_started",
+      "placement": {
+        "xMeasurementId": null,
+        "yMeasurementId": null,
+        "zMeasurementId": null,
+        "status": "unresolved"
+      }
+    },
+    {
+      "id": "NATA-STAIR-W",
+      "name": "Detached hall western staircase",
+      "parentId": "NATA",
+      "measurementIds": [
+        "NATA-STAIR-W.extentNS.G467",
+        "NATA-STAIR-W.extentEW.G467",
+        "NATA-STAIR-W.treadMinimum.G467",
+        "NATA-STAIR-W.treadMaximum.G467",
+        "NATA-STAIR-W.riser.G467"
+      ],
+      "sourceReferences": [
+        "docs/SOURCE_INDEX.md"
+      ],
+      "verificationStatus": "unverified",
+      "meshStatus": "not_started",
+      "placement": {
+        "xMeasurementId": null,
+        "yMeasurementId": null,
+        "zMeasurementId": null,
+        "status": "unresolved"
+      }
+    },
+    {
+      "id": "NATA-STAIR-S",
+      "name": "Detached hall southern staircase",
+      "parentId": "NATA",
+      "measurementIds": [
+        "NATA-STAIR-S.extentEW.G467"
+      ],
+      "sourceReferences": [
+        "docs/SOURCE_INDEX.md"
+      ],
+      "verificationStatus": "unverified",
+      "meshStatus": "not_started",
+      "placement": {
+        "xMeasurementId": null,
+        "yMeasurementId": null,
+        "zMeasurementId": null,
+        "status": "unresolved"
+      }
+    },
+    {
+      "id": "CONTEXT-T2",
+      "name": "Mayadevi / Temple 2",
+      "parentId": null,
+      "measurementIds": [
+        "CONTEXT-T2.porchInteriorSquareSide.G472"
+      ],
+      "sourceReferences": [
+        "docs/SOURCE_INDEX.md"
+      ],
+      "verificationStatus": "unverified",
+      "meshStatus": "not_started",
+      "placement": {
+        "xMeasurementId": null,
+        "yMeasurementId": null,
+        "zMeasurementId": null,
+        "status": "unresolved"
+      }
+    },
+    {
+      "id": "CONTEXT-T3",
+      "name": "Vaishnava / Temple 3",
+      "parentId": null,
+      "measurementIds": [],
+      "sourceReferences": [
+        "docs/SOURCE_INDEX.md"
+      ],
+      "verificationStatus": "unverified",
+      "meshStatus": "not_started",
+      "placement": {
+        "xMeasurementId": null,
+        "yMeasurementId": null,
+        "zMeasurementId": null,
+        "status": "unresolved"
+      }
+    },
+    {
+      "id": "CONTEXT-KITCHEN",
+      "name": "Kitchen and attached well",
+      "parentId": null,
+      "measurementIds": [],
+      "sourceReferences": [
+        "docs/SOURCE_INDEX.md"
+      ],
+      "verificationStatus": "unverified",
+      "meshStatus": "not_started",
+      "placement": {
+        "xMeasurementId": null,
+        "yMeasurementId": null,
+        "zMeasurementId": null,
+        "status": "unresolved"
+      }
+    },
+    {
+      "id": "CONTEXT-REMAINS",
+      "name": "Other subsidiary plinths, wells and enclosure gates",
+      "parentId": null,
+      "measurementIds": [],
+      "sourceReferences": [
+        "docs/SOURCE_INDEX.md"
+      ],
+      "verificationStatus": "unverified",
+      "meshStatus": "not_started",
+      "placement": {
+        "xMeasurementId": null,
+        "yMeasurementId": null,
+        "zMeasurementId": null,
+        "status": "unresolved"
+      }
+    },
+    {
+      "id": "SURYA-SOUTH",
+      "name": "SURYA-SOUTH",
+      "parentId": null,
+      "measurementIds": [
+        "SURYA-SOUTH.wholeSlabHeight.M58",
+        "SURYA-SOUTH.wholeSlabWidth.M58",
+        "SURYA-SOUTH.wholeSlabThickness.M58",
+        "SURYA-SOUTH.figureHeaddressToFoot.G450"
+      ],
+      "sourceReferences": [
+        "docs/SOURCE_INDEX.md"
+      ],
+      "verificationStatus": "unverified",
+      "meshStatus": "not_started",
+      "placement": {
+        "xMeasurementId": null,
+        "yMeasurementId": null,
+        "zMeasurementId": null,
+        "status": "unresolved"
+      }
+    },
+    {
+      "id": "SURYA-WEST",
+      "name": "SURYA-WEST",
+      "parentId": null,
+      "measurementIds": [
+        "SURYA-WEST.wholeSlabHeight.M58",
+        "SURYA-WEST.wholeSlabWidth.M58",
+        "SURYA-WEST.wholeSlabThickness.M58",
+        "SURYA-WEST.figureHeaddressToFoot.G451"
+      ],
+      "sourceReferences": [
+        "docs/SOURCE_INDEX.md"
+      ],
+      "verificationStatus": "unverified",
+      "meshStatus": "not_started",
+      "placement": {
+        "xMeasurementId": null,
+        "yMeasurementId": null,
+        "zMeasurementId": null,
+        "status": "unresolved"
+      }
+    },
+    {
+      "id": "SURYA-PLATE-XXVII",
+      "name": "SURYA-PLATE-XXVII",
+      "parentId": null,
+      "measurementIds": [
+        "SURYA-PLATE-XXVII.figureHeight.G477",
+        "SURYA-PLATE-XXVII.slabHeight.G477",
+        "SURYA-PLATE-XXVII.slabWidth.G477"
+      ],
+      "sourceReferences": [
+        "docs/SOURCE_INDEX.md"
+      ],
+      "verificationStatus": "unverified",
+      "meshStatus": "not_started",
+      "placement": {
+        "xMeasurementId": null,
+        "yMeasurementId": null,
+        "zMeasurementId": null,
+        "status": "unresolved"
+      }
+    },
+    {
+      "id": "WHEEL-RIM-SCROLL-DETAIL",
+      "name": "Animal-inset scroll and beaded borders",
+      "parentId": "WHEEL-REFERENCE",
+      "measurementIds": [
+        "WHEEL-RIM-SCROLL-DETAIL.width",
+        "WHEEL-RIM-SCROLL-DETAIL.height",
+        "WHEEL-RIM-SCROLL-DETAIL.reliefDepth"
+      ],
+      "sourceReferences": [
+        "Mitra pp44–45 photographs; Ganguly Plate XXIII/PDF540; user P2"
+      ],
+      "verificationStatus": "unverified",
+      "meshStatus": "not_started",
+      "placement": {
+        "status": "unresolved"
+      }
+    },
+    {
+      "id": "WHEEL-THIN-BEADS-DETAIL",
+      "name": "Alternating beads and discs",
+      "parentId": "WHEEL-REFERENCE",
+      "measurementIds": [
+        "WHEEL-THIN-BEADS-DETAIL.width",
+        "WHEEL-THIN-BEADS-DETAIL.height",
+        "WHEEL-THIN-BEADS-DETAIL.reliefDepth"
+      ],
+      "sourceReferences": [
+        "Mitra p44/PDF50; user P2"
+      ],
+      "verificationStatus": "unverified",
+      "meshStatus": "not_started",
+      "placement": {
+        "status": "unresolved"
+      }
+    },
+    {
+      "id": "WHEEL-HUB-LOTUS-DETAIL",
+      "name": "Lotus-petal band and beaded rings",
+      "parentId": "WHEEL-REFERENCE",
+      "measurementIds": [
+        "WHEEL-HUB-LOTUS-DETAIL.width",
+        "WHEEL-HUB-LOTUS-DETAIL.height",
+        "WHEEL-HUB-LOTUS-DETAIL.reliefDepth"
+      ],
+      "sourceReferences": [
+        "Mitra p44/PDF50"
+      ],
+      "verificationStatus": "unverified",
+      "meshStatus": "not_started",
+      "placement": {
+        "status": "unresolved"
+      }
+    },
+    {
+      "id": "WHEEL-AXLE-LAKSHMI-DETAIL",
+      "name": "Lakshmi with elephants (Ganguly identification)",
+      "parentId": "WHEEL-REFERENCE",
+      "measurementIds": [
+        "WHEEL-AXLE-LAKSHMI-DETAIL.width",
+        "WHEEL-AXLE-LAKSHMI-DETAIL.height",
+        "WHEEL-AXLE-LAKSHMI-DETAIL.reliefDepth"
+      ],
+      "sourceReferences": [
+        "Ganguly p447/PDF542; Plate XXIII"
+      ],
+      "verificationStatus": "unverified",
+      "meshStatus": "not_started",
+      "placement": {
+        "status": "unresolved"
+      }
+    },
+    {
+      "id": "WHEEL-MEDALLION-KRISHNA-DETAIL",
+      "name": "Krishna with flute and cowherds (text identification)",
+      "parentId": "WHEEL-REFERENCE",
+      "measurementIds": [
+        "WHEEL-MEDALLION-KRISHNA-DETAIL.width",
+        "WHEEL-MEDALLION-KRISHNA-DETAIL.height",
+        "WHEEL-MEDALLION-KRISHNA-DETAIL.reliefDepth"
+      ],
+      "sourceReferences": [
+        "Mitra p45/PDF51"
+      ],
+      "verificationStatus": "unverified",
+      "meshStatus": "not_started",
+      "placement": {
+        "status": "unresolved"
+      }
+    },
+    {
+      "id": "WHEEL-MEDALLION-COUPLE-DETAIL",
+      "name": "Possibly Shiva-Parvati; explicitly tentative",
+      "parentId": "WHEEL-REFERENCE",
+      "measurementIds": [
+        "WHEEL-MEDALLION-COUPLE-DETAIL.width",
+        "WHEEL-MEDALLION-COUPLE-DETAIL.height",
+        "WHEEL-MEDALLION-COUPLE-DETAIL.reliefDepth"
+      ],
+      "sourceReferences": [
+        "Mitra p45/PDF51"
+      ],
+      "verificationStatus": "unverified",
+      "meshStatus": "not_started",
+      "placement": {
+        "status": "unresolved"
+      }
+    },
+    {
+      "id": "UPANA-ELEPHANTS-DETAIL",
+      "name": "Elephant frieze",
+      "parentId": "PLINTH",
+      "measurementIds": [
+        "UPANA-ELEPHANTS-DETAIL.width",
+        "UPANA-ELEPHANTS-DETAIL.height",
+        "UPANA-ELEPHANTS-DETAIL.reliefDepth"
+      ],
+      "sourceReferences": [
+        "Mitra pp28–29/PDF34–35 and p39/PDF45"
+      ],
+      "verificationStatus": "unverified",
+      "meshStatus": "not_started",
+      "placement": {
+        "status": "unresolved"
+      }
+    },
+    {
+      "id": "UPANA-GIRAFFE-DETAIL",
+      "name": "Giraffe described on southern side",
+      "parentId": "PLINTH",
+      "measurementIds": [
+        "UPANA-GIRAFFE-DETAIL.width",
+        "UPANA-GIRAFFE-DETAIL.height",
+        "UPANA-GIRAFFE-DETAIL.reliefDepth"
+      ],
+      "sourceReferences": [
+        "Mitra p39/PDF45 (text)"
+      ],
+      "verificationStatus": "unverified",
+      "meshStatus": "not_started",
+      "placement": {
+        "status": "unresolved"
+      }
+    },
+    {
+      "id": "PLINTH-MOTHER-DETAIL",
+      "name": "Old mother blessing son; daughter-in-law and child",
+      "parentId": "PLINTH",
+      "measurementIds": [
+        "PLINTH-MOTHER-DETAIL.width",
+        "PLINTH-MOTHER-DETAIL.height",
+        "PLINTH-MOTHER-DETAIL.reliefDepth"
+      ],
+      "sourceReferences": [
+        "Mitra pp40–41/PDF46–47 (description)"
+      ],
+      "verificationStatus": "unverified",
+      "meshStatus": "not_started",
+      "placement": {
+        "status": "unresolved"
+      }
+    },
+    {
+      "id": "PLINTH-NAGA-DETAIL",
+      "name": "Naga/nagi coiled around pillar",
+      "parentId": "PLINTH",
+      "measurementIds": [
+        "PLINTH-NAGA-DETAIL.width",
+        "PLINTH-NAGA-DETAIL.height",
+        "PLINTH-NAGA-DETAIL.reliefDepth"
+      ],
+      "sourceReferences": [
+        "Mitra p41/PDF47; user P4"
+      ],
+      "verificationStatus": "unverified",
+      "meshStatus": "not_started",
+      "placement": {
+        "status": "unresolved"
+      }
+    },
+    {
+      "id": "PLINTH-ROYAL-GIRAFFE-DETAIL",
+      "name": "King on elephant receiving visitors and giraffe",
+      "parentId": "PLINTH",
+      "measurementIds": [
+        "PLINTH-ROYAL-GIRAFFE-DETAIL.width",
+        "PLINTH-ROYAL-GIRAFFE-DETAIL.height",
+        "PLINTH-ROYAL-GIRAFFE-DETAIL.reliefDepth"
+      ],
+      "sourceReferences": [
+        "Mitra pp42–43/PDF48–49"
+      ],
+      "verificationStatus": "unverified",
+      "meshStatus": "not_started",
+      "placement": {
+        "status": "unresolved"
+      }
+    },
+    {
+      "id": "PLINTH-THREE-CULTS-DETAIL",
+      "name": "Mahishasuramardini, Jagannatha and linga",
+      "parentId": "PLINTH",
+      "measurementIds": [
+        "PLINTH-THREE-CULTS-DETAIL.width",
+        "PLINTH-THREE-CULTS-DETAIL.height",
+        "PLINTH-THREE-CULTS-DETAIL.reliefDepth"
+      ],
+      "sourceReferences": [
+        "Mitra p42/PDF48; Ganguly p475/PDF576 describes detached slab"
+      ],
+      "verificationStatus": "unverified",
+      "meshStatus": "not_started",
+      "placement": {
+        "status": "unresolved"
+      }
+    },
+    {
+      "id": "PLINTH-GEESE-DETAIL",
+      "name": "Geese and alternating four-petalled/diamond flowers",
+      "parentId": "PLINTH",
+      "measurementIds": [
+        "PLINTH-GEESE-DETAIL.width",
+        "PLINTH-GEESE-DETAIL.height",
+        "PLINTH-GEESE-DETAIL.reliefDepth"
+      ],
+      "sourceReferences": [
+        "Mitra p42/PDF48 (text)"
+      ],
+      "verificationStatus": "unverified",
+      "meshStatus": "not_started",
+      "placement": {
+        "status": "unresolved"
+      }
+    },
+    {
+      "id": "PLINTH-PROCESSION-DETAIL",
+      "name": "Marching army, elephants, carriers and royal assembly",
+      "parentId": "PLINTH",
+      "measurementIds": [
+        "PLINTH-PROCESSION-DETAIL.width",
+        "PLINTH-PROCESSION-DETAIL.height",
+        "PLINTH-PROCESSION-DETAIL.reliefDepth"
+      ],
+      "sourceReferences": [
+        "Mitra pp42–43/PDF48–49"
+      ],
+      "verificationStatus": "unverified",
+      "meshStatus": "not_started",
+      "placement": {
+        "status": "unresolved"
+      }
+    },
+    {
+      "id": "JAG-PISHTA-SCROLL-DETAIL",
+      "name": "Scroll with animals, leaves and beaded border",
+      "parentId": "JAG",
+      "measurementIds": [
+        "JAG-PISHTA-SCROLL-DETAIL.width",
+        "JAG-PISHTA-SCROLL-DETAIL.height",
+        "JAG-PISHTA-SCROLL-DETAIL.reliefDepth"
+      ],
+      "sourceReferences": [
+        "Mitra p46/PDF52"
+      ],
+      "verificationStatus": "unverified",
+      "meshStatus": "not_started",
+      "placement": {
+        "status": "unresolved"
+      }
+    },
+    {
+      "id": "JAG-CHAITYA-DETAIL",
+      "name": "Chaitya-window motifs",
+      "parentId": "JAG-WALL",
+      "measurementIds": [
+        "JAG-CHAITYA-DETAIL.width",
+        "JAG-CHAITYA-DETAIL.height",
+        "JAG-CHAITYA-DETAIL.reliefDepth"
+      ],
+      "sourceReferences": [
+        "Mitra pp46–47/PDF52–53"
+      ],
+      "verificationStatus": "unverified",
+      "meshStatus": "not_started",
+      "placement": {
+        "status": "unresolved"
+      }
+    },
+    {
+      "id": "JAG-KING-MANUSCRIPT-DETAIL",
+      "name": "Seated king with sword, manuscript-bearer and knapsack-bearer",
+      "parentId": "JAG-WALL",
+      "measurementIds": [
+        "JAG-KING-MANUSCRIPT-DETAIL.width",
+        "JAG-KING-MANUSCRIPT-DETAIL.height",
+        "JAG-KING-MANUSCRIPT-DETAIL.reliefDepth"
+      ],
+      "sourceReferences": [
+        "Mitra p47/PDF53 (text)"
+      ],
+      "verificationStatus": "unverified",
+      "meshStatus": "not_started",
+      "placement": {
+        "status": "unresolved"
+      }
+    },
+    {
+      "id": "JAG-CAVALIER-DETAIL",
+      "name": "Royal archer, two animals and foot soldier",
+      "parentId": "JAG-WALL",
+      "measurementIds": [
+        "JAG-CAVALIER-DETAIL.width",
+        "JAG-CAVALIER-DETAIL.height",
+        "JAG-CAVALIER-DETAIL.reliefDepth"
+      ],
+      "sourceReferences": [
+        "Mitra p47/PDF53 (text)"
+      ],
+      "verificationStatus": "unverified",
+      "meshStatus": "not_started",
+      "placement": {
+        "status": "unresolved"
+      }
+    },
+    {
+      "id": "JAG-EMPTY-NICHES-DETAIL",
+      "name": "Pidha-mundis and missing chlorite figures",
+      "parentId": "JAG-WALL",
+      "measurementIds": [
+        "JAG-EMPTY-NICHES-DETAIL.width",
+        "JAG-EMPTY-NICHES-DETAIL.height",
+        "JAG-EMPTY-NICHES-DETAIL.reliefDepth"
+      ],
+      "sourceReferences": [
+        "Mitra p48/PDF54; user P5"
+      ],
+      "verificationStatus": "unverified",
+      "meshStatus": "not_started",
+      "placement": {
+        "status": "unresolved"
+      }
+    },
+    {
+      "id": "DOOR-FOLIAGE-DETAIL",
+      "name": "Foliated leaves",
+      "parentId": "JAG-DOOR-E",
+      "measurementIds": [
+        "DOOR-FOLIAGE-DETAIL.width",
+        "DOOR-FOLIAGE-DETAIL.height",
+        "DOOR-FOLIAGE-DETAIL.reliefDepth"
+      ],
+      "sourceReferences": [
+        "Mitra pp50–51/PDF56–57"
+      ],
+      "verificationStatus": "unverified",
+      "meshStatus": "not_started",
+      "placement": {
+        "status": "unresolved"
+      }
+    },
+    {
+      "id": "DOOR-NAGA-COIL-DETAIL",
+      "name": "Double coil of hooded naga couple",
+      "parentId": "JAG-DOOR-E",
+      "measurementIds": [
+        "DOOR-NAGA-COIL-DETAIL.width",
+        "DOOR-NAGA-COIL-DETAIL.height",
+        "DOOR-NAGA-COIL-DETAIL.reliefDepth"
+      ],
+      "sourceReferences": [
+        "Mitra pp50–51/PDF56–57"
+      ],
+      "verificationStatus": "unverified",
+      "meshStatus": "not_started",
+      "placement": {
+        "status": "unresolved"
+      }
+    },
+    {
+      "id": "DOOR-VAJRA-PAVILIONS-DETAIL",
+      "name": "Vertical vajra-mundi pavilions with amorous figures",
+      "parentId": "JAG-DOOR-E",
+      "measurementIds": [
+        "DOOR-VAJRA-PAVILIONS-DETAIL.width",
+        "DOOR-VAJRA-PAVILIONS-DETAIL.height",
+        "DOOR-VAJRA-PAVILIONS-DETAIL.reliefDepth"
+      ],
+      "sourceReferences": [
+        "Mitra pp50–51/PDF56–57"
+      ],
+      "verificationStatus": "unverified",
+      "meshStatus": "not_started",
+      "placement": {
+        "status": "unresolved"
+      }
+    },
+    {
+      "id": "DOOR-GAJALAKSHMI-DETAIL",
+      "name": "Lakshmi bathed by two elephants on lotuses",
+      "parentId": "JAG-DOOR-E",
+      "measurementIds": [
+        "DOOR-GAJALAKSHMI-DETAIL.width",
+        "DOOR-GAJALAKSHMI-DETAIL.height",
+        "DOOR-GAJALAKSHMI-DETAIL.reliefDepth"
+      ],
+      "sourceReferences": [
+        "Mitra p50/PDF56"
+      ],
+      "verificationStatus": "unverified",
+      "meshStatus": "not_started",
+      "placement": {
+        "status": "unresolved"
+      }
+    },
+    {
+      "id": "DOOR-MEDITATOR-DETAIL",
+      "name": "Bearded meditator under torana flanked by makaras",
+      "parentId": "JAG-DOOR-E",
+      "measurementIds": [
+        "DOOR-MEDITATOR-DETAIL.width",
+        "DOOR-MEDITATOR-DETAIL.height",
+        "DOOR-MEDITATOR-DETAIL.reliefDepth"
+      ],
+      "sourceReferences": [
+        "Mitra p50/PDF56"
+      ],
+      "verificationStatus": "unverified",
+      "meshStatus": "not_started",
+      "placement": {
+        "status": "unresolved"
+      }
+    },
+    {
+      "id": "NAVAGRAHA-DETACHED-DETAIL",
+      "name": "Nine grahas in tiered pavilions",
+      "parentId": "JAG-DOOR-E",
+      "measurementIds": [
+        "NAVAGRAHA-DETACHED-DETAIL.width",
+        "NAVAGRAHA-DETACHED-DETAIL.height",
+        "NAVAGRAHA-DETACHED-DETAIL.reliefDepth"
+      ],
+      "sourceReferences": [
+        "Mitra p49/PDF55; Ganguly pp463–464/PDF560–561"
+      ],
+      "verificationStatus": "unverified",
+      "meshStatus": "not_started",
+      "placement": {
+        "status": "unresolved"
+      }
+    },
+    {
+      "id": "ROOF-PROCESSION-DETAIL",
+      "name": "Cavalry, infantry and elephants",
+      "parentId": "JAG-POTALA-1",
+      "measurementIds": [
+        "ROOF-PROCESSION-DETAIL.width",
+        "ROOF-PROCESSION-DETAIL.height",
+        "ROOF-PROCESSION-DETAIL.reliefDepth"
+      ],
+      "sourceReferences": [
+        "Mitra pp52–53/PDF58–59; Ganguly p459/PDF556"
+      ],
+      "verificationStatus": "unverified",
+      "meshStatus": "not_started",
+      "placement": {
+        "status": "unresolved"
+      }
+    },
+    {
+      "id": "ROOF-KANYAS-DETAIL",
+      "name": "Sixteen kanyas described; individual positions unresolved",
+      "parentId": "JAG-POTALA-1",
+      "measurementIds": [
+        "ROOF-KANYAS-DETAIL.width",
+        "ROOF-KANYAS-DETAIL.height",
+        "ROOF-KANYAS-DETAIL.reliefDepth"
+      ],
+      "sourceReferences": [
+        "Mitra p52/PDF58"
+      ],
+      "verificationStatus": "unverified",
+      "meshStatus": "not_started",
+      "placement": {
+        "status": "unresolved"
+      }
+    },
+    {
+      "id": "ROOF-BHAIRAVA-DETAIL",
+      "name": "Martand Bhairava; four heads, six arms",
+      "parentId": "JAG-POTALA-1",
+      "measurementIds": [
+        "ROOF-BHAIRAVA-DETAIL.width",
+        "ROOF-BHAIRAVA-DETAIL.height",
+        "ROOF-BHAIRAVA-DETAIL.reliefDepth"
+      ],
+      "sourceReferences": [
+        "Mitra p53/PDF59"
+      ],
+      "verificationStatus": "unverified",
+      "meshStatus": "not_started",
+      "placement": {
+        "status": "unresolved"
+      }
+    },
+    {
+      "id": "ROOF-VINA-DETAIL",
+      "name": "Vina player",
+      "parentId": "JAG-POTALA-2",
+      "measurementIds": [
+        "ROOF-VINA-DETAIL.width",
+        "ROOF-VINA-DETAIL.height",
+        "ROOF-VINA-DETAIL.reliefDepth"
+      ],
+      "sourceReferences": [
+        "Mitra pp54–55/PDF60–61"
+      ],
+      "verificationStatus": "unverified",
+      "meshStatus": "not_started",
+      "placement": {
+        "status": "unresolved"
+      }
+    },
+    {
+      "id": "ROOF-DRUMMER-DETAIL",
+      "name": "Female drummer in p55 photograph",
+      "parentId": "JAG-POTALA-2",
+      "measurementIds": [
+        "ROOF-DRUMMER-DETAIL.width",
+        "ROOF-DRUMMER-DETAIL.height",
+        "ROOF-DRUMMER-DETAIL.reliefDepth"
+      ],
+      "sourceReferences": [
+        "Mitra p55/PDF61"
+      ],
+      "verificationStatus": "unverified",
+      "meshStatus": "not_started",
+      "placement": {
+        "status": "unresolved"
+      }
+    },
+    {
+      "id": "CROWN-PETALS-DETAIL",
+      "name": "Two bands of long petals",
+      "parentId": "JAG-CROWN",
+      "measurementIds": [
+        "CROWN-PETALS-DETAIL.width",
+        "CROWN-PETALS-DETAIL.height",
+        "CROWN-PETALS-DETAIL.reliefDepth"
+      ],
+      "sourceReferences": [
+        "Mitra p55/PDF61; p16/PDF22"
+      ],
+      "verificationStatus": "unverified",
+      "meshStatus": "not_started",
+      "placement": {
+        "status": "unresolved"
+      }
+    },
+    {
+      "id": "CROWN-SUPPORTS-DETAIL",
+      "name": "Eight lions and eight crouching support figures described",
+      "parentId": "JAG-CROWN",
+      "measurementIds": [
+        "CROWN-SUPPORTS-DETAIL.width",
+        "CROWN-SUPPORTS-DETAIL.height",
+        "CROWN-SUPPORTS-DETAIL.reliefDepth"
+      ],
+      "sourceReferences": [
+        "Mitra p55/PDF61"
+      ],
+      "verificationStatus": "unverified",
+      "meshStatus": "not_started",
+      "placement": {
+        "status": "unresolved"
+      }
+    },
+    {
+      "id": "SANCTUARY-BOAR-DEER-DETAIL",
+      "name": "Boar and herd of deer",
+      "parentId": "SANCTUARY",
+      "measurementIds": [
+        "SANCTUARY-BOAR-DEER-DETAIL.width",
+        "SANCTUARY-BOAR-DEER-DETAIL.height",
+        "SANCTUARY-BOAR-DEER-DETAIL.reliefDepth"
+      ],
+      "sourceReferences": [
+        "Mitra p56/PDF62 (text)"
+      ],
+      "verificationStatus": "unverified",
+      "meshStatus": "not_started",
+      "placement": {
+        "status": "unresolved"
+      }
+    },
+    {
+      "id": "SANCTUARY-DONOR-DETAIL",
+      "name": "Kneeling donor king with priests",
+      "parentId": "SANCTUARY",
+      "measurementIds": [
+        "SANCTUARY-DONOR-DETAIL.width",
+        "SANCTUARY-DONOR-DETAIL.height",
+        "SANCTUARY-DONOR-DETAIL.reliefDepth"
+      ],
+      "sourceReferences": [
+        "Mitra pp60–61/PDF66–67 (description)"
+      ],
+      "verificationStatus": "unverified",
+      "meshStatus": "not_started",
+      "placement": {
+        "status": "unresolved"
+      }
+    },
+    {
+      "id": "SURYA-SOUTH-OBS-DETAIL",
+      "name": "Surya with Aruna, seven horses, attendants, Usha and Pratyusha",
+      "parentId": "SURYA-SOUTH",
+      "measurementIds": [
+        "SURYA-SOUTH-OBS-DETAIL.width",
+        "SURYA-SOUTH-OBS-DETAIL.height",
+        "SURYA-SOUTH-OBS-DETAIL.reliefDepth"
+      ],
+      "sourceReferences": [
+        "Mitra p58/PDF64; Ganguly pp449–450/PDF544–545"
+      ],
+      "verificationStatus": "unverified",
+      "meshStatus": "not_started",
+      "placement": {
+        "status": "unresolved"
+      }
+    },
+    {
+      "id": "SURYA-WEST-OBS-DETAIL",
+      "name": "Surya with crown and tilaka",
+      "parentId": "SURYA-WEST",
+      "measurementIds": [
+        "SURYA-WEST-OBS-DETAIL.width",
+        "SURYA-WEST-OBS-DETAIL.height",
+        "SURYA-WEST-OBS-DETAIL.reliefDepth"
+      ],
+      "sourceReferences": [
+        "Mitra pp58–59/PDF64–65; Ganguly p451/PDF546"
+      ],
+      "verificationStatus": "unverified",
+      "meshStatus": "not_started",
+      "placement": {
+        "status": "unresolved"
+      }
+    },
+    {
+      "id": "SURYA-NORTH-OBS-DETAIL",
+      "name": "Surya on horse, donor and priest standing",
+      "parentId": "SANCTUARY",
+      "measurementIds": [
+        "SURYA-NORTH-OBS-DETAIL.width",
+        "SURYA-NORTH-OBS-DETAIL.height",
+        "SURYA-NORTH-OBS-DETAIL.reliefDepth"
+      ],
+      "sourceReferences": [
+        "Mitra p60/PDF66 (text); Ganguly p448/PDF543"
+      ],
+      "verificationStatus": "unverified",
+      "meshStatus": "not_started",
+      "placement": {
+        "status": "unresolved"
+      }
+    },
+    {
+      "id": "NATA-GUARDIANS-DETAIL",
+      "name": "Paired lions on elephants with human victims",
+      "parentId": "NATA",
+      "measurementIds": [
+        "NATA-GUARDIANS-DETAIL.width",
+        "NATA-GUARDIANS-DETAIL.height",
+        "NATA-GUARDIANS-DETAIL.reliefDepth"
+      ],
+      "sourceReferences": [
+        "Mitra pp60–63/PDF66–69; user P1"
+      ],
+      "verificationStatus": "unverified",
+      "meshStatus": "not_started",
+      "placement": {
+        "status": "unresolved"
+      }
+    },
+    {
+      "id": "NORTH-ELEPHANTS-DETAIL",
+      "name": "Colossal harnessed elephants",
+      "parentId": "JAG-STAIR-N",
+      "measurementIds": [
+        "NORTH-ELEPHANTS-DETAIL.width",
+        "NORTH-ELEPHANTS-DETAIL.height",
+        "NORTH-ELEPHANTS-DETAIL.reliefDepth"
+      ],
+      "sourceReferences": [
+        "Mitra pp28–29/PDF34–35 and pp62–63/PDF68–69; Ganguly Plate XXVI/PDF572"
+      ],
+      "verificationStatus": "unverified",
+      "meshStatus": "not_started",
+      "placement": {
+        "status": "unresolved"
+      }
+    },
+    {
+      "id": "SOUTH-HORSES-DETAIL",
+      "name": "War horses and headless rider on western horse",
+      "parentId": "JAG-STAIR-S",
+      "measurementIds": [
+        "SOUTH-HORSES-DETAIL.width",
+        "SOUTH-HORSES-DETAIL.height",
+        "SOUTH-HORSES-DETAIL.reliefDepth"
+      ],
+      "sourceReferences": [
+        "Mitra pp26–27/PDF32–33 and p63/PDF69"
+      ],
+      "verificationStatus": "unverified",
+      "meshStatus": "not_started",
+      "placement": {
+        "status": "unresolved"
+      }
+    },
+    {
+      "id": "NATA-WOMEN-NICHES-DETAIL",
+      "name": "Women with child, bird, flowers and wet hair",
+      "parentId": "NATA",
+      "measurementIds": [
+        "NATA-WOMEN-NICHES-DETAIL.width",
+        "NATA-WOMEN-NICHES-DETAIL.height",
+        "NATA-WOMEN-NICHES-DETAIL.reliefDepth"
+      ],
+      "sourceReferences": [
+        "Mitra pp64–65/PDF70–71"
+      ],
+      "verificationStatus": "unverified",
+      "meshStatus": "not_started",
+      "placement": {
+        "status": "unresolved"
+      }
+    },
+    {
+      "id": "NATA-DIKPALAS-DETAIL",
+      "name": "Dikpalas and female counterparts described",
+      "parentId": "NATA",
+      "measurementIds": [
+        "NATA-DIKPALAS-DETAIL.width",
+        "NATA-DIKPALAS-DETAIL.height",
+        "NATA-DIKPALAS-DETAIL.reliefDepth"
+      ],
+      "sourceReferences": [
+        "Mitra p66/PDF72 (text)"
+      ],
+      "verificationStatus": "unverified",
+      "meshStatus": "not_started",
+      "placement": {
+        "status": "unresolved"
+      }
+    },
+    {
+      "id": "NATA-PILLAR-MUSICIAN-DETAIL",
+      "name": "Musicians, dancers, devotees and chamara bearers",
+      "parentId": "NATA-PILLAR",
+      "measurementIds": [
+        "NATA-PILLAR-MUSICIAN-DETAIL.width",
+        "NATA-PILLAR-MUSICIAN-DETAIL.height",
+        "NATA-PILLAR-MUSICIAN-DETAIL.reliefDepth"
+      ],
+      "sourceReferences": [
+        "Mitra pp65–66/PDF71–72; user P4 location not proven"
+      ],
+      "verificationStatus": "unverified",
+      "meshStatus": "not_started",
+      "placement": {
+        "status": "unresolved"
+      }
+    },
+    {
+      "id": "NATA-PILLAR-LIONS-DETAIL",
+      "name": "Lions rampant on elephants",
+      "parentId": "NATA-PILLAR",
+      "measurementIds": [
+        "NATA-PILLAR-LIONS-DETAIL.width",
+        "NATA-PILLAR-LIONS-DETAIL.height",
+        "NATA-PILLAR-LIONS-DETAIL.reliefDepth"
+      ],
+      "sourceReferences": [
+        "Mitra p66/PDF72"
+      ],
+      "verificationStatus": "unverified",
+      "meshStatus": "not_started",
+      "placement": {
+        "status": "unresolved"
+      }
+    },
+    {
+      "id": "NATA-LOTUS-CEILING-DETAIL",
+      "name": "Surya on lotus, eight and sixteen petal circles with dancers",
+      "parentId": "NATA",
+      "measurementIds": [
+        "NATA-LOTUS-CEILING-DETAIL.width",
+        "NATA-LOTUS-CEILING-DETAIL.height",
+        "NATA-LOTUS-CEILING-DETAIL.reliefDepth"
+      ],
+      "sourceReferences": [
+        "Mitra p67/PDF73 (description)"
+      ],
+      "verificationStatus": "unverified",
+      "meshStatus": "not_started",
+      "placement": {
+        "status": "unresolved"
+      }
+    },
+    {
+      "id": "T2-GARGOYLE-DETAIL",
+      "name": "Crocodile head with fish",
+      "parentId": "CONTEXT-T2",
+      "measurementIds": [
+        "T2-GARGOYLE-DETAIL.width",
+        "T2-GARGOYLE-DETAIL.height",
+        "T2-GARGOYLE-DETAIL.reliefDepth"
+      ],
+      "sourceReferences": [
+        "Mitra p70/PDF76 (description)"
+      ],
+      "verificationStatus": "unverified",
+      "meshStatus": "not_started",
+      "placement": {
+        "status": "unresolved"
+      }
+    },
+    {
+      "id": "T2-NATARAJA-DETAIL",
+      "name": "Six-armed Nataraja with attendants and bull",
+      "parentId": "CONTEXT-T2",
+      "measurementIds": [
+        "T2-NATARAJA-DETAIL.width",
+        "T2-NATARAJA-DETAIL.height",
+        "T2-NATARAJA-DETAIL.reliefDepth"
+      ],
+      "sourceReferences": [
+        "Mitra p71/PDF77 (description)"
+      ],
+      "verificationStatus": "unverified",
+      "meshStatus": "not_started",
+      "placement": {
+        "status": "unresolved"
+      }
+    },
+    {
+      "id": "T2-AGNI-DETAIL",
+      "name": "Agni seated on goat",
+      "parentId": "CONTEXT-T2",
+      "measurementIds": [
+        "T2-AGNI-DETAIL.width",
+        "T2-AGNI-DETAIL.height",
+        "T2-AGNI-DETAIL.reliefDepth"
+      ],
+      "sourceReferences": [
+        "Mitra p71/PDF77 (description)"
+      ],
+      "verificationStatus": "unverified",
+      "meshStatus": "not_started",
+      "placement": {
+        "status": "unresolved"
+      }
+    },
+    {
+      "id": "T3-JAMB-RIVERS-DETAIL",
+      "name": "Ganga and Yamuna",
+      "parentId": "CONTEXT-T3",
+      "measurementIds": [
+        "T3-JAMB-RIVERS-DETAIL.width",
+        "T3-JAMB-RIVERS-DETAIL.height",
+        "T3-JAMB-RIVERS-DETAIL.reliefDepth"
+      ],
+      "sourceReferences": [
+        "Mitra p73/PDF79 (description)"
+      ],
+      "verificationStatus": "unverified",
+      "meshStatus": "not_started",
+      "placement": {
+        "status": "unresolved"
+      }
+    },
+    {
+      "id": "SURYA-XXVII-OBS-DETAIL",
+      "name": "Surya from ancillary Ramachandi western niche",
+      "parentId": "SURYA-PLATE-XXVII",
+      "measurementIds": [
+        "SURYA-XXVII-OBS-DETAIL.width",
+        "SURYA-XXVII-OBS-DETAIL.height",
+        "SURYA-XXVII-OBS-DETAIL.reliefDepth"
+      ],
+      "sourceReferences": [
+        "Ganguly Plate XXVII/PDF578 and pp477–478/PDF580–581"
+      ],
+      "verificationStatus": "unverified",
+      "meshStatus": "not_started",
+      "placement": {
+        "status": "unresolved"
+      }
+    }
+  ],
+  "nonMetricFacts": [
+    {
+      "id": "roof-groups",
+      "elementId": "JAG",
+      "property": "majorPotalaCount",
+      "value": 3,
+      "unit": "count",
+      "source": "Mitra p.52 / PDF58",
+      "evidence": "historical_record",
+      "verificationStatus": "source_verified",
+      "notes": "Historical/topological count, not a metric dimension or verified present-day inventory."
+    },
+    {
+      "id": "wall-registers",
+      "elementId": "JAG-WALL",
+      "property": "registerCount",
+      "value": 5,
+      "unit": "count",
+      "source": "Mitra p.47 / PDF53",
+      "evidence": "historical_record",
+      "verificationStatus": "source_verified",
+      "notes": "Historical/topological count, not a metric dimension or verified present-day inventory."
+    },
+    {
+      "id": "jamb-facets",
+      "elementId": "JAG-DOOR-E",
+      "property": "facetCount",
+      "value": 8,
+      "unit": "count",
+      "source": "Mitra p.50 / PDF56",
+      "evidence": "historical_record",
+      "verificationStatus": "source_verified",
+      "notes": "Historical/topological count, not a metric dimension or verified present-day inventory."
+    },
+    {
+      "id": "historic-wheels",
+      "elementId": "PLINTH",
+      "property": "historicalWheelPairs",
+      "value": 12,
+      "unit": "pairs",
+      "source": "Mitra p.37 / PDF43",
+      "evidence": "historical_record",
+      "verificationStatus": "source_verified",
+      "notes": "Historical/topological count, not a metric dimension or verified present-day inventory."
+    }
+  ]
+}

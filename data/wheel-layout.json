@@ -1,0 +1,11 @@
+{
+  "status": "provisional_layout_not_surviving_wheel_census",
+  "sourceImages": ["User revision photograph 1: close wheel", "User revision photograph 5: wheel attached to projected plinth", "Ganguly Plate XXIV / PDF554: repeated lateral wheel topology"],
+  "evidence": "proportional_inference",
+  "fittingMethod": "Arrange two bays on either side of north/south stairs using fractions of the provisional plinth width. Sample the actual plinth surface over the full rim before attaching. Bay coordinates are presentation fits, not measured present-day positions.",
+  "uncertaintyStatus": "placement_not_quantified",
+  "halfWidthFractions": [-0.75, -0.44, 0.44, 0.75],
+  "embeddingMeters": 0.025,
+  "embeddingMeaning": "Engineering mesh overlap to avoid a visible floating seam, not an archaeological dimension.",
+  "wheelDimensions": "Resolve existing wheel dimensions through the provisional SurveyRegistry layer. Do not rescale for camera visibility."
+}

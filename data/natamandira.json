@@ -1,0 +1,21 @@
+{
+  "status": "provisional_reference_based_reconstruction",
+  "uncertainty": "Unquantified; no photogrammetry, measured modern plan or complete sculpture survey supplied.",
+  "sourceImages": "User Natamandira references, 18 October 2026: eastern stair frontal and guardian closeups (1–5, 8), plan (6), aerial (7), south/west/north (9–11), platform and pillar carvings (12–24).",
+  "historicalReferences": ["NATA.externalSquareSideExcludingStairs.G466", "NATA-STAIR-E.extentEW.G467", "Mitra pp64–67: detached hall and four central pillars"],
+  "method": "Separate provisional design layer. Historical records remain evidence_only. Platform span and east stair run adopted as historical scale references, not verified current dimensions. Remaining dimensions and all individual carvings are approximate visual fits. No restoration of a roof or ceiling.",
+  "signTranscription": {"totalArea":"23.8 Sq Meter", "interiorHall":"12 Sq Meter", "firstPlatform":"3.6 Meter", "secondPlatform":"0.5 Meter", "approach":"4 Flights of Steps (3 Meter Wide)"},
+  "signInterpretation": "Area labels retained verbatim and not converted into linear dimensions. Platform heights and 3m clear eastern flight are provisional interpretations of the sign.",
+  "centreX": 52,
+  "platformHalf": 11.2776,
+  "platformHeight": 3.6,
+  "upperHalf": 7.5,
+  "upperRise": 0.5,
+  "pillarHeight": 4.7,
+  "eastStairRun": 7.62,
+  "eastStairWidth": 3,
+  "stairCount": 14,
+  "guardianHeightApprox": 4.6,
+  "placementNote": "East of jagamohana, detached by a ground-level court. 52m centre is a site-layout estimate. Surrounding modern boundary extended for presentation, not surveyed.",
+  "sculptureNote": "Sculptural studies from supplied frontal/oblique photos: lion over crouching elephant, victim form, raised paws, eyes, muzzle, mane, crown and harness. Poses, hidden surfaces, facial profiles and relief figures are approximations. Right and left guardians vary. No deity identifications claimed. Photograph pixels and watermarks are not used as textures."
+}

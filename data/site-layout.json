@@ -1,0 +1,212 @@
+{
+  "schemaVersion": 1,
+  "status": "topological_review_only",
+  "coordinateSystem": {
+    "units": "m",
+    "east": "+X",
+    "west": "-X",
+    "up": "+Y",
+    "north": "-Z",
+    "south": "+Z"
+  },
+  "sites": [
+    {
+      "elementId": "JAG",
+      "name": "Surviving jagamohana",
+      "positionMeters": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "constraint": "Origin is a chosen coordinate convention at projected centre, not a surveyed point.",
+      "sourceReference": "Mitra pp38,46,56",
+      "coordinateStatus": "conventional_origin",
+      "polygonMeters": null
+    },
+    {
+      "elementId": "PLINTH",
+      "name": "Shared raised platform",
+      "positionMeters": {
+        "x": null,
+        "y": null,
+        "z": null
+      },
+      "constraint": "Supports JAG and sanctuary; outline and site datum unresolved.",
+      "sourceReference": "Mitra pp38–42; Ganguly pp444–446",
+      "coordinateStatus": "unresolved",
+      "polygonMeters": null
+    },
+    {
+      "elementId": "SANCTUARY",
+      "name": "Former sanctuary and surviving western remains",
+      "positionMeters": {
+        "x": null,
+        "y": null,
+        "z": null
+      },
+      "constraint": "West of JAG (x < 0); connection, offsets and irregular current walls unresolved.",
+      "sourceReference": "Mitra pp46,56; Ganguly Plate XXIV",
+      "coordinateStatus": "unresolved",
+      "polygonMeters": null
+    },
+    {
+      "elementId": "JAG-STAIR-E",
+      "name": "East staircase and approach",
+      "positionMeters": {
+        "x": null,
+        "y": null,
+        "z": null
+      },
+      "constraint": "East of JAG; joins shared platform. Exact run and width unresolved.",
+      "sourceReference": "Mitra pp38–39; P3/P5",
+      "coordinateStatus": "unresolved",
+      "polygonMeters": null
+    },
+    {
+      "elementId": "NATA",
+      "name": "Detached roofless hall",
+      "positionMeters": {
+        "x": null,
+        "y": null,
+        "z": null
+      },
+      "constraint": "Farther east beyond ground-level gap; no invented centre distance.",
+      "sourceReference": "Mitra pp64–67; Ganguly pp466–471",
+      "coordinateStatus": "unresolved",
+      "polygonMeters": null
+    },
+    {
+      "elementId": "CONTEXT-T2",
+      "name": "Mayadevi / Temple 2",
+      "positionMeters": {
+        "x": null,
+        "y": null,
+        "z": null
+      },
+      "constraint": "West of main temple according to Mitra; Ganguly southeast text conflicts with his plan.",
+      "sourceReference": "Mitra p69; Ganguly p472/Plate XXIV",
+      "coordinateStatus": "unresolved",
+      "polygonMeters": null
+    },
+    {
+      "elementId": "CONTEXT-T3",
+      "name": "Vaishnava / Temple 3",
+      "positionMeters": {
+        "x": null,
+        "y": null,
+        "z": null
+      },
+      "constraint": "Southwest of Temple 2.",
+      "sourceReference": "Mitra p71",
+      "coordinateStatus": "unresolved",
+      "polygonMeters": null
+    },
+    {
+      "elementId": "CONTEXT-KITCHEN",
+      "name": "Kitchen and well",
+      "positionMeters": {
+        "x": null,
+        "y": null,
+        "z": null
+      },
+      "constraint": "South of NATA.",
+      "sourceReference": "Mitra pp74–75",
+      "coordinateStatus": "unresolved",
+      "polygonMeters": null
+    },
+    {
+      "elementId": "CONTEXT-REMAINS",
+      "name": "Other plinths, well and gates",
+      "positionMeters": {
+        "x": null,
+        "y": null,
+        "z": null
+      },
+      "constraint": "Relative sequence in Mitra pp74–75; exact positions unresolved.",
+      "sourceReference": "Mitra pp74–75",
+      "coordinateStatus": "unresolved",
+      "polygonMeters": null
+    }
+  ],
+  "wheelGroups": [
+    {
+      "id": "sanctuary-north",
+      "elementId": "SANCTUARY",
+      "side": "north",
+      "historicalCount": 6,
+      "currentCount": null,
+      "centresMeters": null,
+      "sourceReference": "Ganguly p446/PDF539; Mitra p18/PDF24",
+      "notes": "Historical group count; not authorization to duplicate intact wheels or assume equal spacing."
+    },
+    {
+      "id": "sanctuary-south",
+      "elementId": "SANCTUARY",
+      "side": "south",
+      "historicalCount": 6,
+      "currentCount": null,
+      "centresMeters": null,
+      "sourceReference": "Ganguly p446/PDF539; Mitra p18/PDF24",
+      "notes": "Historical group count; not authorization to duplicate intact wheels or assume equal spacing."
+    },
+    {
+      "id": "jaga-north",
+      "elementId": "JAG",
+      "side": "north",
+      "historicalCount": 4,
+      "currentCount": null,
+      "centresMeters": null,
+      "sourceReference": "Ganguly p446/PDF539; Mitra p18/PDF24",
+      "notes": "Historical group count; not authorization to duplicate intact wheels or assume equal spacing."
+    },
+    {
+      "id": "jaga-south",
+      "elementId": "JAG",
+      "side": "south",
+      "historicalCount": 4,
+      "currentCount": null,
+      "centresMeters": null,
+      "sourceReference": "Ganguly p446/PDF539; Mitra p18/PDF24",
+      "notes": "Historical group count; not authorization to duplicate intact wheels or assume equal spacing."
+    },
+    {
+      "id": "east-stair-north",
+      "elementId": "JAG-STAIR-E",
+      "side": "north",
+      "historicalCount": 2,
+      "currentCount": null,
+      "centresMeters": null,
+      "sourceReference": "Ganguly p446/PDF539; Mitra p18/PDF24",
+      "notes": "Historical group count; not authorization to duplicate intact wheels or assume equal spacing."
+    },
+    {
+      "id": "east-stair-south",
+      "elementId": "JAG-STAIR-E",
+      "side": "south",
+      "historicalCount": 2,
+      "currentCount": null,
+      "centresMeters": null,
+      "sourceReference": "Ganguly p446/PDF539; Mitra p18/PDF24",
+      "notes": "Historical group count; not authorization to duplicate intact wheels or assume equal spacing."
+    }
+  ],
+  "roofCourses": {
+    "counts": [
+      6,
+      6,
+      5
+    ],
+    "sourceReference": "Ganguly p459/PDF556",
+    "individualRiseMeters": null,
+    "individualOverhangMeters": null
+  },
+  "distances": [
+    {
+      "id": "jaga-nata-gap",
+      "valueMeters": null,
+      "sourceReference": "Mitra pp64–67; Ganguly Plate XXIV",
+      "notes": "No precise scan- or perspective-derived spacing accepted."
+    }
+  ],
+  "imagePolicy": "docs/SITE_PLAN.svg uses schematic page positions, never world coordinates. P7 is unverified and supplies no accepted dimensions."
+}

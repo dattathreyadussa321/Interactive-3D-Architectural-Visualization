@@ -1,0 +1,14 @@
+{
+ "status":"provisional_visual_detail_not_exact_carving",
+ "sources":["Mitra p47/PDF53: pidha-mundi and other miniature shrine forms", "Mitra p51/PDF57: photographed east doorway foliate facets", "User east approach photograph and Mitra p16/PDF22: broad stone stair"],
+ "evidence":"photo_estimate",
+ "uncertaintyStatus":"not_quantified",
+ "method":"Approximate geometric relief and canopy profiles fitted to existing provisional bay and doorway dimensions; not a per-carving trace or a source-specific figure sculpt.",
+ "nicheCanopyWidthFractions":[0.82,0.65,0.48],
+ "leafCountPerJamb":28,
+ "leafWidthFacetFraction":0.42,
+ "leafHeightOpeningFraction":0.027,
+ "eastTreadSlabCount":5,
+ "eastTreadJointMeters":0.008,
+ "note":"Counts are visual detail choices, not verified historical counts. Existing opening width and stair rise/run remain unchanged. No west opening is added."
+}

@@ -1,0 +1,28 @@
+{
+  "status": "hypothetical_not_verified_Konark_interior",
+  "sourceImages": ["User 18 October 2026 interior photographs 3, 4 and 5; monument identity unverified"],
+  "evidence": "proportional_inference",
+  "uncertaintyStatus": "not_quantified_not_archaeological_dimensions",
+  "method": "Generic column and concentric ceiling study inspired by supplied photographs, fitted inside the provisional exterior envelope. Not a restoration of the sealed jagamohana.",
+  "roomHalfCoreFraction": 0.58,
+  "columnOffsetFraction": 0.52,
+  "columnRadiusFraction": 0.055,
+  "columnHeightWallFraction": 0.72,
+  "ceilingRingCount": 8,
+  "walkthroughOpenings": {
+    "authorization": "User 18 October 2026 request: open existing entrances and connect jagamohana to sanctuary",
+    "faces": ["east", "north", "south", "west"],
+    "westWidthSource": "Provisional door.width reused for navigable connection; not a measured west opening",
+    "westHeightSource": "Provisional door.height reused; not a measured west opening",
+    "topologySource": "Mitra p46/PDF52 historical west passage to sanctum",
+    "status": "interpretive_route_not_current_access_claim"
+  },
+  "wheelDetail": {
+    "source": "User 18 October 2026 wheel close-up, image 1",
+    "method": "Approximate radial layering, beaded borders and broad-spoke silhouettes; identifiable figurative medallions are not fabricated.",
+    "rimBeadCount": 96,
+    "beadRadiusFraction": 0.008,
+    "medallionRadiusMultiplier": 1.8,
+    "status": "photo_estimate_unquantified"
+  }
+}
