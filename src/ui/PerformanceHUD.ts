@@ -11,7 +11,7 @@ export class PerformanceHUD {
     this.triangles = Math.max(this.triangles, this.renderer.info.render.triangles);
     if (now - this.start >= 1000) {
       const fps = this.frames * 1000 / (now - this.start);
-      this.element.value = `${fps.toFixed(1)} FPS\n${this.calls} peak calls/frame\n${this.triangles.toLocaleString()} peak triangles/frame\nWebGL 2 · PCF soft · 2048²`;
+      this.element.value = `${fps.toFixed(1)} FPS\n${this.calls} peak calls/frame\n${this.triangles.toLocaleString()} peak triangles/frame\nWebGL 2 · PCF soft shadows`;
       this.start = now; this.frames = 0; this.calls = 0; this.triangles = 0;
     }
   }

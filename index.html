@@ -1,7 +1,19 @@
-﻿<!doctype html>
-<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Konark · Solar lighting laboratory</title></head>
+<!doctype html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Konark · Demo 2 architectural explorer</title></head>
 <body><main id="viewport" aria-label="Three dimensional jagamohana architectural study"></main>
-<header><small>CS 5800 · PHASE 1</small><h1>Konark / Sun study</h1><p>Primary architectural study · provisional source fitting</p></header>
+<header><small>CS 5800 · DEMO 2</small><h1>Konark / Explore the architecture</h1><p>Heritage stories · guided tour · adaptive geometry</p></header>
+<div id="hotspot-layer" aria-label="Architectural markers"></div>
+<aside id="hotspot-card" hidden><button id="hotspot-close" aria-label="Close heritage information">Close</button><h2></h2><p></p></aside>
+<section id="demo-panel" aria-label="Demo 2 exploration">
+<h2>Explore Konark</h2>
+<label><input id="hotspots" type="checkbox" checked> Heritage markers</label>
+<select id="heritage-select" aria-label="Heritage stories"><option value="">Choose an architectural story</option></select>
+<p>Markers are projected annotations; use the list to explore all nine stories.</p>
+<button id="tour-start">Start tour</button><button id="tour-pause">Pause / resume</button><button id="tour-stop">Stop</button>
+<output id="tour-status">Exterior tour · 75 seconds</output>
+<label><input id="lod" type="checkbox" checked> Distance-based detail (LOD)</label><output id="lod-status"></output>
+<details><summary>Compare rendering performance</summary><p>Same whole-site view and noon lighting. Two 6-second samples after warmup. Keep this tab visible; Escape cancels.</p><button id="lod-compare">Compare LOD off / on</button><button id="lod-export">Export results</button><output id="lod-result"></output></details>
+</section>
 <section id="sun-panel" aria-label="Solar lighting controls">
 <h2>22 October 2026 · Konark</h2><label for="time">Time in India <output id="time-label" for="time"></output></label>
 <input id="time" type="range" min="360" max="1080" step="1" value="720">
@@ -9,7 +21,7 @@
 <label><input id="shadows" type="checkbox" checked> Real-time shadows</label>
 <label><input id="sun-path" type="checkbox"> Show sun path</label>
 <p>Drag to orbit · scroll to zoom. +X east, −Z north.</p>
-<label for="view">View <select id="view"><option value="perspective">Three-quarter</option><option value="east">East / front</option><option value="north">North</option><option value="south">South</option><option value="aerial">Monument aerial</option><option value="nata">Natamandira / three-quarter</option><option value="nata-east">Natamandira / eastern stair</option><option value="guardian">Eastern guardian / detail</option><option value="site">Whole site / lawns</option></select></label>
+<label for="view">View <select id="view"><option value="perspective">Three-quarter</option><option value="east">East / front</option><option value="north">North</option><option value="south">South</option><option value="aerial">Monument aerial</option><option value="nata">Natamandira / three-quarter</option><option value="nata-east">Natamandira / eastern stair</option><option value="guardian">Eastern guardian / detail</option><option value="horse">Southern horse / detail</option><option value="site">Whole site / lawns</option></select></label>
 <output id="view-label"></output>
 <p>Natamandira: roofless hall and sculpted eastern guardians. Carvings are approximate interpretations of the supplied photographs.</p>
 <button id="capture">Save view</button>
@@ -25,4 +37,3 @@
 <output id="measurement"></output></details>
 </section><output id="performance">Measuring frame rate…</output><div id="status" role="status">Loading WebGL 2 scene…</div>
 <script type="module" src="/src/main.ts"></script></body></html>
-

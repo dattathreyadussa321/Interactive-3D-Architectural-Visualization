@@ -9,6 +9,10 @@ import { ViewPresets, type ViewName } from '../ui/ViewPresets';
 import { FrameMeasurement } from '../ui/FrameMeasurement';
 import { FirstPersonController } from '../navigation/FirstPersonController';
 import { CollisionSystem } from '../navigation/CollisionSystem';
+import { DetailLevels } from '../scene/DetailLevels';
+import { GuidedTour } from '../navigation/GuidedTour';
+import { HeritageHotspots } from '../ui/HeritageHotspots';
+import { LODStudy } from '../ui/LODStudy';
 
 export class Application {
   readonly renderer = createRenderer();
@@ -20,14 +24,17 @@ export class Application {
     document.querySelector('#viewport')!.append(this.renderer.domElement);
     let controls: OrbitControls;
     let walker: FirstPersonController | undefined;
+    const tour=new GuidedTour();
+    let study:LODStudy|undefined;
     const switchView = (name: ViewName) => {
+      study?.cancel();tour.stop();
       walker?.exit();
       this.views.perspective.fov=48;this.views.perspective.updateProjectionMatrix();
       controls?.dispose(); this.views.select(name);
       controls = new OrbitControls(this.camera, this.renderer.domElement);
       controls.target.copy(this.views.target); controls.enableDamping = true;
-      controls.enableRotate = ['perspective','nata','nata-east','guardian'].includes(name);
-      controls.maxPolarAngle = controls.enableRotate ? Math.PI * 0.499 : Math.PI; controls.minDistance = name==='guardian'?2:12; controls.maxDistance = 180;
+      controls.enableRotate = ['perspective','nata','nata-east','guardian','horse'].includes(name);
+      controls.maxPolarAngle = controls.enableRotate ? Math.PI * 0.499 : Math.PI; controls.minDistance = ['guardian','horse'].includes(name)?2:12; controls.maxDistance = 180;
       controls.update();
       document.querySelector<HTMLSelectElement>('#view')!.value=name;
       document.querySelector<HTMLOutputElement>('#view-label')!.value = `${name} / ${controls.enableRotate?'perspective':'orthographic'}`;
@@ -44,6 +51,31 @@ export class Application {
     this.scene.add(temple ? temple.scene : createLightingTestScene());
     if (temple) walker = new FirstPersonController(this.views.perspective, this.renderer.domElement,
       new CollisionSystem([temple.scene]), document.querySelector<HTMLElement>('#navigation-status')!);
+    // Build collisions before swapping render detail: walking retains the full geometry.
+    const detail=temple?new DetailLevels(temple.architecture,true):null;
+    const hotspots=new HeritageHotspots(document.querySelector('#hotspot-layer')!,document.querySelector('#hotspot-card')!);
+    const lodToggle=document.querySelector<HTMLInputElement>('#lod')!;
+    const tourStatus=document.querySelector<HTMLOutputElement>('#tour-status')!;
+    document.querySelector('#hotspots')!.addEventListener('change',e=>hotspots.setVisible((e.target as HTMLInputElement).checked));
+    lodToggle.onchange=()=>{if(detail)detail.enabled=lodToggle.checked;};
+    document.querySelector('#tour-start')!.addEventListener('click',()=>{switchView('perspective');controls.enabled=false;tour.start();});
+    document.querySelector('#tour-pause')!.addEventListener('click',()=>{if(tour.active)tour.paused=!tour.paused;});
+    const stopTour=()=>{if(tour.active){tour.stop();controls.target.set(0,10,0);controls.enabled=true;}};
+    document.querySelector('#tour-stop')!.addEventListener('click',stopTour);
+    document.addEventListener('keydown',e=>{if(e.code==='Escape'){stopTour();study?.cancel();}});
+    document.addEventListener('visibilitychange',()=>{if(document.hidden&&tour.active)tour.paused=true;});
+    let savedLOD=true,savedTime=720;
+    const demoControls=()=>Array.from(document.querySelectorAll<HTMLInputElement|HTMLButtonElement|HTMLSelectElement>('#sun-panel input,#sun-panel button,#sun-panel select,#demo-panel input,#demo-panel button'));
+    study=new LODStudy(this.renderer,document.querySelector('#lod-result')!,on=>{if(detail)detail.enabled=on;},()=>{
+      if(detail)detail.enabled=savedLOD;lodToggle.checked=savedLOD;this.sun.setTime(savedTime);controls.enabled=true;
+      demoControls().forEach(c=>c.disabled=false);
+    });
+    document.querySelector('#lod-compare')!.addEventListener('click',()=>{
+      if(!detail)return;switchView('site');controls.enabled=false;savedLOD=detail.enabled;savedTime=this.sun.minutes;this.sun.setTime(720);
+      demoControls().forEach(c=>c.disabled=true);study!.begin(performance.now());
+    });
+    document.querySelector('#lod-export')!.addEventListener('click',()=>study!.download());
+    if(!temple)document.querySelector<HTMLElement>('#demo-panel')!.hidden=true;
     document.querySelector<HTMLButtonElement>('#walk')!.disabled = !temple;
     document.querySelector('#walk')!.addEventListener('click', () => {
       if (!walker) return;
@@ -85,6 +117,7 @@ export class Application {
     }
     this.sun.bindUI();
     const resize = () => {
+      study?.cancel();
       this.renderer.setSize(innerWidth, innerHeight);
       this.views.resize(innerWidth, innerHeight);
     };
@@ -115,8 +148,13 @@ export class Application {
         const fraction=Math.min(1,(now-sweepStart)/6000); this.sun.setTime(360+fraction*720);
         if(fraction===1){sweepStart=null;this.sun.setTime(Number(document.querySelector<HTMLInputElement>('#time')!.value));}
       }
-      if (walker?.active) walker.update(dt); else controls.update();
-      this.renderer.render(this.scene, this.camera); hud.update(now); measurement.update(now);
+      if(tour.active){tour.update(dt,this.views.perspective);if(!tour.active){controls.target.set(52,4,0);controls.enabled=true;}}
+      else if (walker?.active) walker.update(dt); else if(controls.enabled)controls.update();
+      tourStatus.value=tour.active?`${tour.paused?'Paused':'Playing'} · ${Math.round(tour.progress*100)}%`:'Exterior tour · 75 seconds';
+      if(detail?.update(this.camera))this.sun.invalidateShadows();
+      document.querySelector<HTMLOutputElement>('#lod-status')!.value=detail?`${detail.summary.simplified} / ${detail.summary.sections} sections simplified`:'';
+      hotspots.update(this.camera);
+      this.renderer.render(this.scene, this.camera); hud.update(now); measurement.update(now);study?.update(now);
       document.querySelector<HTMLElement>('#status')!.hidden = true;
     });
   }

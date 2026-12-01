@@ -11,6 +11,7 @@ import wheelLayout from '../../data/wheel-layout.json';
 import { createInterpretiveInterior } from './InterpretiveInterior';
 import { createSanctuary,createLandscape } from './SiteContext';
 import { createNatamandira } from './Natamandira';
+import { createHorseStudies } from './HorseStudies';
 export function createTemple(interpretive=false){
  const architecture=new Group();architecture.name='Stage 2 surviving jagamohana study';
  const stone=createStoneMaterial(),dark=createStoneMaterial(0x655b4a),chlorite=createStoneMaterial(0x716f5c);
@@ -39,6 +40,7 @@ export function createTemple(interpretive=false){
  }architecture.add(wheel);
  architecture.add(createSanctuary(plinthHeight(),stone));
  architecture.add(createNatamandira());
+ architecture.add(createHorseStudies());
  const bounds=new Box3().setFromObject(architecture);
  const scene=new Group();scene.add(architecture,createLandscape(dark));
  return {scene,architecture,bounds,wheel};
